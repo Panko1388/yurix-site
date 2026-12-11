@@ -3,255 +3,1115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yurix — E-commerce on Amazon, eBay & Shopify</title>
-<meta name="description" content="Yurix is an e-commerce company. We sell on Amazon, eBay and Shopify, and help brands and sellers grow online through hands-on consulting.">
-<meta property="og:title" content="Yurix — E-commerce on Amazon, eBay & Shopify">
-<meta property="og:description" content="We sell on Amazon, eBay and Shopify, and help sellers grow online.">
+<title>Levitating UFO Lamp With Galaxy Base | Yurix</title>
+<meta name="description" content="A small UFO lamp that floats above a glowing galaxy base. Touch to change colors, tap to spin. $279.00 with free US shipping and 30-day returns.">
+<link rel="canonical" href="https://yurix.info/">
+<meta name="theme-color" content="#14152a">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0f1b2d">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1b2d'/%3E%3Cpath d='M18 16l14 18 14-18M32 34v16' stroke='%23ff7a45' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:site_name" content="Yurix">
+<meta property="og:title" content="Levitating UFO Lamp With Galaxy Base | Yurix">
+<meta property="og:description" content="A levitating UFO lamp that floats above a glowing galaxy base. Touch to change colors, tap to spin.">
+<meta property="og:url" content="https://yurix.info/">
+<meta property="og:image" content="https://yurix.info/img/hero-purple-1200.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314152a'/%3E%3Cpath d='M11 15a5 5 0 0 1 10 0' fill='%235EE6E0'/%3E%3Cellipse cx='16' cy='16' rx='10' ry='3' fill='%235EE6E0'/%3E%3Crect x='7' y='22' width='18' height='3' rx='1.5' fill='%23FF5FD2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-purple-800.webp" imagesrcset="img/hero-purple-480.webp 480w, img/hero-purple-800.webp 800w, img/hero-purple-1200.webp 1200w, img/hero-purple-1600.webp 1600w, img/hero-purple-2400.webp 2400w" imagesizes="(min-width: 900px) 640px, calc(100vw - 32px)" fetchpriority="high">
+<!-- шрифт не блокирует отрисовку: сначала системный, Sora подменяет после загрузки -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600&display=swap"></noscript>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Yurix","email":"info@yurix.info","telephone":"+1-646-229-1140","description":"E-commerce company selling on Amazon, eBay and Shopify, and offering e-commerce consulting."}
+{"@context":"https://schema.org","@type":"Organization","name":"Yurix","url":"https://yurix.info/","email":"info@yurix.info","telephone":"+1-646-229-1140","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"info@yurix.info","areaServed":"US","availableLanguage":"English","hoursAvailable":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}}}
 </script>
 <style>
-  :root {
-    --ink: #0f1b2d; --text: #1c2433; --muted: #5b6577; --bg: #ffffff; --soft: #f4f6f9;
-    --line: #e4e8ee; --accent: #ff7a45; --accent-ink: #ffffff; --card: #ffffff;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --text: #e6e9ef; --muted: #9aa4b5; --bg: #0b1320; --soft: #111b2b; --line: #1f2b3d; --card: #121d2e; }
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  [id] { scroll-margin-top: 68px; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.65 Manrope, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
-  a { color: inherit; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
-  h1, h2, h3 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
+@font-face{font-family:"Sora Fallback";src:local("Arial"),local("Arimo"),local("Liberation Sans"),local("Roboto");size-adjust:108%}@font-face{font-family:"Sora Fallback Wide";src:local("DejaVu Sans");size-adjust:92%}
+:root{
+  --night:oklch(.155 .03 278);--deep:oklch(.125 .025 278);--surface:oklch(.2 .035 278);--surface-2:oklch(.25 .04 278);
+  --fg:oklch(.965 .008 270);--haze:oklch(.77 .03 275);--line:oklch(.33 .045 278);--line-strong:oklch(.5 .045 278);--ink:oklch(.17 .03 278);
+  --signal:#5EE6E0;--signal-hi:oklch(.93 .09 190);--nebula:#FF5FD2;
+  --display:"Sora","Sora Fallback","Sora Fallback Wide",ui-sans-serif,system-ui,sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --pad:16px
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+html.lock{overflow:hidden}
+body{margin:0;background:var(--night);color:var(--fg);font:16px/1.6 var(--body);overflow-x:clip}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:600;margin:0;text-wrap:pretty}
+p,ol,ul,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--fg);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:8px;top:-64px;z-index:200;background:var(--fg);color:var(--ink);padding:12px 16px;border-radius:8px;font-weight:600}
+.skip:focus{top:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.sec{padding:40px 0;position:relative}
+.sec+.sec{padding-top:0}
+.h2{font-size:30px;line-height:1.15;letter-spacing:-.02em}
+.lead{color:var(--haze);font-size:18px;max-width:52ch;margin-top:12px}
+.small{font-size:16px;color:var(--haze);letter-spacing:.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border-radius:999px;border:0;cursor:pointer;font:600 15px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background-color .2s,transform .2s}
+.btn-buy{background:var(--signal);color:var(--ink)}
+.btn-buy:hover{background:var(--signal-hi)}
+.btn-buy:active{transform:translateY(1px)}
+.btn-ghost{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 1px var(--line)}
+.btn-ghost:hover{background:var(--surface-2)}
+.btn-lg{min-height:56px;width:100%}
+.cta{margin-top:32px}
+/* announcement */
+.ann{position:relative;min-height:40px;background:var(--deep);color:var(--haze);font-size:16px;letter-spacing:.02em}
+.ann span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .4s}
+.ann span.on{opacity:1}
+/* header */
+.hdr{position:sticky;top:0;z-index:50;background:color-mix(in oklch,var(--night) 96%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hdr-in{display:flex;align-items:center;gap:4px;height:56px}
+.logo{display:inline-flex;align-items:center;min-height:44px;margin-right:auto;font:600 20px/1 var(--display);letter-spacing:.18em;text-decoration:none}
+.nav{display:none}
+.icon-btn{position:relative;flex:none;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:999px;background:none;color:var(--fg);cursor:pointer;transition:background-color .2s}
+.icon-btn:hover{background:var(--surface-2)}
+.cart-count{position:absolute;top:3px;right:1px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--fg);color:var(--ink);font:600 11px/18px var(--body);text-align:center}
+.pill{position:relative;min-height:44px;padding:0 16px;margin-left:4px}
+.pill::before{content:"";position:absolute;inset:-4px 0}
+.menu{position:absolute;left:0;right:0;top:100%;background:var(--night);border-bottom:1px solid var(--line);padding:4px var(--pad) 16px}
+.menu a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--line);text-decoration:none;font-size:18px}
+.menu a:last-child{border-bottom:0}
+/* hero */
+.hero{position:relative;overflow:hidden;background-color:var(--night)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:
+    radial-gradient(circle at 23px 41px,oklch(1 0 0/.75) 0 1px,transparent 1.6px),
+    radial-gradient(circle at 97px 13px,oklch(1 0 0/.5) 0 .8px,transparent 1.4px),
+    radial-gradient(circle at 61px 88px,oklch(.9 .05 330/.55) 0 1px,transparent 1.6px),
+    radial-gradient(circle at 150px 120px,oklch(1 0 0/.35) 0 1.2px,transparent 2px);background-size:137px 113px,181px 157px,223px 199px,293px 251px;-webkit-mask-image:linear-gradient(180deg,#000 0 42%,transparent 60%);mask-image:linear-gradient(180deg,#000 0 42%,transparent 60%)}
+@media (min-width:900px){.hero::before{-webkit-mask-image:linear-gradient(90deg,transparent 0 48%,#000 70%);mask-image:linear-gradient(90deg,transparent 0 48%,#000 70%)}}
+.hero-in>:not(.hero-media){position:relative;z-index:1}
+.hero-in{position:relative}
+.hero-in{display:grid;gap:12px;padding-block:8px 32px}
+.hero-media{position:relative;order:-1}
+/* видео-петли: поверх фото того же кадра, грузятся после загрузки страницы и только в зоне видимости */
+.loop{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;border-radius:20px;opacity:0;transition:opacity .6s;pointer-events:none}
+.loop.on{opacity:1}
+.frow-media{position:relative}
+.halo{position:absolute;inset:-14% -10%;pointer-events:none;
+  background:radial-gradient(closest-side at 34% 46%,color-mix(in oklch,var(--nebula) 42%,transparent),transparent),
+             radial-gradient(closest-side at 70% 62%,color-mix(in oklch,var(--signal) 26%,transparent),transparent);
+  animation:breathe 6s ease-in-out infinite alternate}
+@keyframes breathe{from{opacity:.55;transform:scale(.96)}to{opacity:.95;transform:scale(1.04)}}
+.hero-media img{position:relative;width:100%;aspect-ratio:4/3;border-radius:20px;box-shadow:0 24px 64px oklch(.05 .02 278/.6)}
+.hero h1{font-size:36px;line-height:1.1;letter-spacing:-.02em}
+.hero .sub{color:var(--haze);margin-top:8px}
+.hero .btn{width:100%;margin-top:16px}
+.hero .small{margin-top:8px}
+/* facts */
+.facts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fact{display:flex;flex-direction:column;gap:8px;padding:20px 16px}
+.fact:nth-child(odd){border-right:1px solid var(--line)}
+.fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.fact svg{flex:none;width:28px;height:28px;color:var(--fg)}
+.fact b{display:block;font:600 18px/1.3 var(--display)}
+.fact span{color:var(--haze);line-height:1.4}
+.fact{align-items:center;text-align:center}
+/* how */
+.split{display:grid;gap:32px;margin-top:32px}
+.photo{position:relative;border-radius:20px;overflow:hidden;background:var(--surface)}
+.photo img{width:100%}
+.steps{display:grid;grid-auto-flow:column;grid-auto-columns:80%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:24px}
+.steps::-webkit-scrollbar{display:none}
+.step{scroll-snap-align:start;border-radius:20px;overflow:hidden;background:var(--surface)}
+.step img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.step-t{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:16px}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);font:600 18px/1 var(--display)}
+.step h3{font-size:20px;line-height:1.3;margin-top:8px}
+.step p{color:var(--haze);margin-top:4px}
+/* colors */
+.stage{position:relative;padding:24px;border-radius:20px;background:radial-gradient(closest-side,color-mix(in oklch,var(--nebula) 16%,transparent),transparent),var(--surface)}
+.stage{margin-top:24px}
+/* телефон: в блоке покупки сначала цена и кнопка, галерея после (к этому месту человек видел 10+ фото) */
+@media (max-width:899px){#buy .gal{order:2}}
+/* сцены: лента на телефоне, 4 в ряд на компьютере */
+.scenes{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:24px}
+.scenes::-webkit-scrollbar{display:none}
+.scene{scroll-snap-align:start}
+.scene img,.frow img,.gift img{width:100%;height:auto;border-radius:20px}
+.roles{margin-top:32px}
+.scene p{margin-top:8px;font-weight:600}
+.scene span{display:block;color:var(--haze);font-weight:400}
+/* выгоды: фото + текст, по очереди слева и справа */
+.frows{display:grid;gap:40px;margin-top:24px}
+.frow{display:grid;gap:16px;align-items:center}
+.frow h3{font:600 26px/1.15 var(--display);letter-spacing:-.02em}
+.frow p{margin-top:8px;color:var(--haze);font-size:18px;max-width:46ch}
+.frow ul{display:none;margin-top:16px;gap:8px}
+.frow li{display:flex;gap:8px;align-items:center}
+.frow li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--signal);flex:none}
+.gift{display:grid;gap:24px;align-items:center;padding:16px;border-radius:20px;background:var(--surface)}
+.gift h2{margin-bottom:8px}
+.gift p{color:var(--haze);font-size:18px}
+.gift .btn{margin-top:24px}
+.stage img{width:100%;max-width:480px;height:auto;margin:0 auto;border-radius:16px}
+.cstack{display:grid}.cstack img{grid-area:1/1;opacity:0;transition:opacity .45s}.cstack img.on{opacity:1}
+.cpills{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:24px}
+.cpill{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);font:500 16px/1 var(--body);cursor:pointer;transition:background-color .2s,box-shadow .2s}
+.cpill:hover{background:var(--surface-2)}
+.cpill i{width:14px;height:14px;border-radius:50%;background:var(--c);flex:none}
+.cpill[aria-checked="true"]{border-color:var(--fg);box-shadow:0 0 0 2px var(--night),0 0 0 4px var(--fg)}
+.note{margin-top:16px}
+/* size */
+.xview{position:relative;border-radius:20px;overflow:hidden;background:var(--surface)}
+.xview img{width:100%;height:auto}
+.xview .xdims{position:absolute;inset:0;width:100%;height:100%}
+.xdims .dim,.xdims .lead{fill:none;stroke:var(--haze);stroke-width:3}
+.xdims .ext{stroke-dasharray:8 10}
+.xdims text{fill:var(--fg);font:500 40px var(--body);paint-order:stroke;stroke:var(--night);stroke-width:10px;stroke-linejoin:round;stroke-opacity:.7}
+.xdims .n circle{fill:var(--fg)}
+.xdims .n text{fill:var(--ink);font:600 36px var(--display);text-anchor:middle;stroke:none}
+@media (max-width:899px){.xdims text{font-size:52px}.xdims .n text{font-size:44px}.xdims .n circle{r:38}}
+.layers{display:grid;gap:16px;margin-top:4px}
+.layers li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.layers i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--fg);color:var(--ink);font:600 15px/1 var(--display);font-style:normal;margin-top:2px}
+.layers b{display:block;font:600 18px/1.3 var(--display)}
+.layers span{color:var(--haze);line-height:1.45}
+.size-line{font-size:18px;margin-top:20px}
+/* compare */
+.cmp-note{margin-top:24px;color:var(--haze)}
+.cmp{width:100%;margin-top:16px;border-collapse:separate;border-spacing:0;background:var(--surface);border-radius:20px;overflow:hidden}
+.cmp th,.cmp td{padding:16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp tbody tr:last-child td,.cmp tbody tr:last-child th{border-bottom:0}
+.cmp thead th{vertical-align:bottom}
+.cmp thead th{font-size:16px;color:var(--haze);font-weight:500;letter-spacing:.01em}
+.cmp thead th:last-child{color:var(--fg);font:600 16px var(--display)}
+.cmp tbody th{font-weight:600}
+.cmp .usual{display:none;color:var(--haze)}
+/* ленты сцен: едут навстречу, вторая половина — копия для бесшовности; при «меньше движения» — просто прокрутка */
+.rb .h2 em{font-style:normal;color:var(--signal)}
+.rb-rows{display:grid;gap:12px;margin-top:24px;overflow:hidden}
+.rb-track{display:flex;gap:12px;width:max-content;animation:rb 60s linear infinite}
+.rb-track.rb-r{animation-direction:reverse}
+.rb-track li{flex:none;width:240px;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:var(--surface)}
+.rb-track img{width:100%;height:100%;object-fit:cover}
+@keyframes rb{to{transform:translateX(calc(-50% - 6px))}}
+@media (min-width:900px){.rb-track li{width:360px}}
+@media (prefers-reduced-motion:reduce){.rb-track{animation:none}.rb-rows{overflow-x:auto}}
+/* buy */
+.buy-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.g-view{position:relative}
+.g-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.g-track::-webkit-scrollbar{display:none}
+/* телефон: ленты до края экрана — соседняя карточка выглядывает от края, а не обрезается по полю 16 px (Андре 26.10) */
+@media (max-width:899px){.scenes,.steps,.g-track{margin-inline:calc(-1 * var(--pad,16px));padding-inline:var(--pad,16px);scroll-padding-inline:var(--pad,16px)}}
 
-  /* header */
-  header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
-  .bar { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-  .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 22px; text-decoration: none; letter-spacing: -0.03em; }
-  .logo svg { width: 32px; height: 32px; }
-  nav { display: flex; gap: 28px; font-weight: 600; font-size: 15px; }
-  nav a { text-decoration: none; color: var(--muted); }
-  nav a:hover { color: var(--text); }
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 15px; text-decoration: none; transition: transform .15s, box-shadow .15s; }
-  .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 24px -8px var(--accent); }
-  .btn.ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.35); }
-  .btn.ghost:hover { border-color: #fff; box-shadow: none; }
-
-  /* hero */
-  .hero { background: radial-gradient(1200px 500px at 85% -10%, #24406b 0%, transparent 60%), var(--ink); color: #fff; padding: 112px 0 104px; position: relative; overflow: hidden; }
-  .hero .eyebrow { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 20px; }
-  .hero h1 { font-size: clamp(40px, 6.4vw, 72px); font-weight: 800; max-width: 17ch; }
-  .hero h1 em { font-style: normal; color: var(--accent); }
-  .hero p { font-size: 20px; color: #b9c4d6; max-width: 54ch; margin: 24px 0 36px; }
-  .hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
-  .platforms { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 64px; }
-  .chip { padding: 10px 18px; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; font-weight: 700; font-size: 15px; color: #dfe6f1; background: rgba(255,255,255,.04); }
-
-  /* sections */
-  section { padding: 96px 0; }
-  .head { max-width: 640px; margin-bottom: 48px; }
-  .head .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-  .head h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 800; margin-top: 10px; }
-  .head p { color: var(--muted); font-size: 18px; margin: 16px 0 0; }
-
-  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; transition: transform .2s, box-shadow .2s, border-color .2s; }
-  .card:hover { transform: translateY(-4px); border-color: transparent; box-shadow: 0 20px 40px -20px rgba(15,27,45,.35); }
-  .icon { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); margin-bottom: 20px; }
-  .icon svg { width: 24px; height: 24px; }
-  .card h3 { font-size: 20px; font-weight: 700; margin-bottom: 10px; }
-  .card p { color: var(--muted); font-size: 16px; margin: 0; }
-
-  .soft { background: var(--soft); }
-  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: s; }
-  .step { padding: 32px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); }
-  .step::before { counter-increment: s; content: "0" counter(s); display: block; font-weight: 800; font-size: 40px; color: var(--accent); letter-spacing: -0.03em; margin-bottom: 12px; }
-  .step h3 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
-  .step p { color: var(--muted); margin: 0; font-size: 16px; }
-
-  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
-  .about p { color: var(--muted); font-size: 18px; margin: 0 0 16px; }
-  .list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
-  .list li { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); font-weight: 600; }
-  .list svg { flex: none; width: 22px; height: 22px; color: var(--accent); margin-top: 2px; }
-
-  /* contact */
-  .contact { background: var(--ink); color: #fff; border: 1px solid var(--line); border-radius: 28px; padding: 64px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
-  .contact h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 800; }
-  .contact p { color: #b9c4d6; font-size: 18px; margin: 16px 0 0; }
-  .lines { display: grid; gap: 14px; }
-  .line { display: flex; align-items: center; gap: 16px; padding: 20px 22px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); text-decoration: none; transition: background .2s; }
-  .line:hover { background: rgba(255,255,255,.12); }
-  .line svg { flex: none; width: 24px; height: 24px; color: var(--accent); }
-  .line small { display: block; color: #9aa7bb; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
-  .line strong { font-size: 18px; word-break: break-all; }
-
-  footer { padding: 40px 0; color: var(--muted); font-size: 15px; }
-  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-
-  @media (max-width: 960px) {
-    .grid { grid-template-columns: repeat(2, 1fr); }
-    .about, .contact { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 680px) {
-    .wrap { padding: 0 16px; }
-    nav { display: none; }
-    .bar .btn { padding: 10px 16px; }
-    .hero { padding: 72px 0 72px; }
-    .hero p { font-size: 18px; }
-    .platforms { margin-top: 44px; }
-    section { padding: 64px 0; }
-    .grid, .steps { grid-template-columns: 1fr; }
-    .contact { padding: 36px 22px; border-radius: 22px; }
-  }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+.g-track li{flex:0 0 80%;scroll-snap-align:start;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:var(--surface)}
+.g-track img{width:100%;height:100%;object-fit:cover}
+.g-arrow{position:absolute;top:calc(50% - 22px);width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:color-mix(in oklch,var(--night) 78%,transparent);backdrop-filter:blur(8px);color:var(--fg);cursor:pointer;box-shadow:0 4px 16px oklch(.05 .02 278/.5);transition:background-color .2s}
+.g-arrow:hover{background:var(--surface-2)}
+.g-arrow:disabled{visibility:hidden}
+.g-prev{left:8px}.g-next{right:8px}
+.g-dots{display:flex;justify-content:center}
+.g-count{display:none;margin-top:12px;text-align:center;color:var(--haze);font-variant-numeric:tabular-nums}
+@media (max-width:899px){.g-dots{display:none}.g-count{display:block}.g-track li:not([data-on]) .g-pill{opacity:0}}
+.g-dot{width:44px;height:44px;display:grid;place-items:center;border:0;background:none;cursor:pointer}
+.g-dot::after{content:"";width:8px;height:8px;border-radius:4px;background:var(--line-strong);transition:width .2s,background-color .2s}
+.g-dot:hover::after{background:var(--haze)}
+.g-dot[aria-current="true"]::after{width:20px;background:var(--fg)}
+/* 13 точек по 44 px не входят в 358 px телефона: там точки только показывают место, листают свайп и стрелки */
+@media (max-width:899px){.g-dot{width:24px;pointer-events:none}}
+.checks{display:grid;gap:8px;margin-top:16px}
+.checks li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}
+.checks svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--signal)}
+.g-track li{position:relative}
+.g-cap{position:absolute;left:0;right:0;bottom:0;padding:48px 16px 14px;background:linear-gradient(transparent,oklch(.08 .02 278/.82));font:600 20px/1.2 var(--display);letter-spacing:-.01em;color:#fff;pointer-events:none}
+.g-cap em{font-style:normal;color:var(--signal)}
+.g-pill{position:absolute;top:12px;padding:4px 12px;border-radius:999px;font:600 16px/1.4 var(--body);letter-spacing:.06em;text-transform:uppercase;background:oklch(.1 .02 278/.7);color:#fff;pointer-events:none}
+.g-pill.l{right:12px}.g-pill.r{right:12px;top:calc(50% + 12px);background:var(--signal);color:var(--ink)}
+@media (min-width:900px){.g-cap{font-size:26px;padding:64px 24px 20px}}
+.secure{display:flex;gap:8px;align-items:center;color:var(--haze);margin-top:12px}
+.hero-rv{display:inline-flex;gap:8px;align-items:center;min-height:44px;color:var(--fg);text-decoration-color:var(--line-strong);text-underline-offset:4px}
+.hero-rv:empty{visibility:hidden}
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:color-mix(in oklch,var(--night) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+.sbar.on{transform:none;visibility:visible}
+body:has(.burger[aria-expanded="true"]) .sbar{visibility:hidden}
+.sbar img{width:48px;height:36px;object-fit:cover;border-radius:8px}
+.sbar .t{flex:1;min-width:0;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbar .t span{display:block;color:var(--haze);font-weight:400}
+.sbar .btn{min-height:48px;padding:0 20px}
+.sbar-on .ft{padding-bottom:96px}
+@media (min-width:900px){.sbar{display:none}}
+.info-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.pname{font:600 20px/1.25 var(--display);letter-spacing:-.01em}
+.price{font:600 20px/1.25 var(--display);white-space:nowrap}
+.variant{color:var(--haze);margin-top:4px}
+.info .btn-lg{margin-top:20px}
+.info .small{margin-top:12px}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.acc{margin-top:24px;border-bottom:1px solid var(--line)}
+.acc details{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+.acc summary,.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;font-weight:600}
+.plus{flex:none;width:20px;height:20px;transition:transform .2s}
+details[open]>summary .plus{transform:rotate(45deg)}
+.acc .body{padding-bottom:20px;color:var(--haze)}
+.specs{display:grid;grid-template-columns:96px 1fr;gap:8px 16px}
+.specs dt{color:var(--fg);font-weight:600}
+.body a,.faq a{color:var(--fg);text-underline-offset:3px}
+/* trust cards */
+.cards{display:grid;margin-top:32px}
+.card{padding:24px 0;border-top:1px solid var(--line)}
+.card .k{font-size:16px;color:var(--haze);letter-spacing:.01em}
+.card h3{font-size:20px;line-height:1.3;margin-top:4px}
+.card p{color:var(--haze);margin-top:8px}
+/* faq */
+.faq{max-width:760px;margin-top:32px;border-bottom:1px solid var(--line)}
+.faq details{border-top:1px solid var(--line)}
+.faq summary{min-height:64px;padding:12px 0;font-size:18px;line-height:1.4}
+.faq-help{display:none}
+.faq-row{margin-top:32px}.faq-row>.faq{margin-top:0}
+@media (min-width:900px){.faq-row{display:grid;grid-template-columns:minmax(0,760px) 1fr;gap:56px;align-items:start}.faq-help{display:block;padding:24px;border-radius:20px;background:var(--surface)}.faq-help h3{font:600 20px/1.3 var(--display)}.faq-help p{margin-top:8px;color:var(--haze)}.faq-help a{color:var(--fg)}}
+.faq .body{padding-bottom:20px;color:var(--haze);max-width:62ch}
+/* closing */
+.closing{position:relative;overflow:hidden;text-align:center;padding:24px 0 40px}
+.closing::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(closest-side at 50% 50%,color-mix(in oklch,var(--nebula) 30%,transparent),transparent 100%);transform:scale(1.1,.9)}
+.closing h2{position:relative;font-size:48px;line-height:1.1;letter-spacing:-.03em;max-width:12ch;margin:0 auto}
+.closing .btn,.closing p{position:relative}
+.closing p{margin-top:12px}
+/* footer */
+.ft{background:var(--deep);border-top:1px solid var(--line);padding:32px 0}
+.ft-grid{display:grid}
+.ft-col{border-bottom:1px solid var(--line)}
+.ft summary,.ft h2{display:flex;align-items:center;justify-content:space-between;min-height:56px;font:600 16px/1.3 var(--display)}
+.ft ul{padding-bottom:12px}
+.ft li a,.ft-biz a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;color:var(--haze);text-decoration:none}
+.ft li a:hover,.ft-biz a:hover{color:var(--fg);text-decoration:underline;text-underline-offset:3px}
+.ft-biz{padding-bottom:16px;color:var(--haze)}
+.ft-biz p{min-height:44px;display:flex;align-items:center}
+.card a,.faq a,.acc a{display:inline-block;padding:12px 0;margin:-12px 0}
+.ft-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:24px}
+.ft-bottom .pay{margin-top:0}
+/* cart */
+.scrim{position:fixed;inset:0;z-index:90;background:oklch(.08 .02 278/.65);opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
+.scrim.open{opacity:1;visibility:visible;transition:opacity .25s}
+.cart{position:fixed;top:0;right:0;bottom:0;z-index:100;width:min(420px,100%);display:flex;flex-direction:column;background:var(--night);border-left:1px solid var(--line);transform:translateX(100%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s}
+.cart.open{transform:none;visibility:visible;transition:transform .3s ease}
+.cart-head{display:flex;align-items:center;justify-content:space-between;min-height:64px;padding:0 8px 0 16px;border-bottom:1px solid var(--line)}
+.cart-head h2{font-size:20px}
+.cart-main{flex:1;overflow-y:auto;padding:16px}
+.line{display:grid;grid-template-columns:72px 1fr;gap:16px}
+.line img{width:72px;height:72px;object-fit:contain;border-radius:12px;background:var(--surface)}
+.line-top{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.line-sub{color:var(--haze);font-size:16px}
+.line-ctl{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line-strong);border-radius:999px}
+.qty button{width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:none;color:var(--fg);cursor:pointer;font:500 20px/1 var(--body)}
+.qty button:hover{background:var(--surface-2)}
+.qty button:disabled{opacity:.35;cursor:default;background:none}
+.qty input{width:40px;height:44px;border:0;background:none;color:var(--fg);font:600 16px var(--body);text-align:center;-moz-appearance:textfield;appearance:textfield}
+.qty input::-webkit-inner-spin-button,.qty input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.line-remove{min-height:44px;padding:0 4px;border:0;background:none;color:var(--haze);font:16px var(--body);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.line-remove:hover{color:var(--fg)}
+.cart-msg{margin-top:16px;padding:12px 16px;border-radius:12px;background:var(--surface);font-size:16px}
+.cart-foot{padding:16px;border-top:1px solid var(--line)}
+.cart-row{display:flex;justify-content:space-between;font-size:18px;font-weight:600}
+.cart-foot ul{margin-top:8px;color:var(--haze);font-size:16px}
+.cart-foot li{display:flex;gap:8px;align-items:center;padding:2px 0}
+.cart-foot .btn{margin-top:16px}
+.cart-empty{display:none;padding:48px 8px;text-align:center}
+.cart-empty p{font:600 20px/1.3 var(--display);margin-bottom:24px}
+.cart.is-empty .cart-empty{display:block}
+.cart.is-empty .cart-lines,.cart.is-empty .cart-foot{display:none}
+@media (max-width:899px){.hero h1 span{display:block}.stage{padding:0;background:none}.stage img{max-width:none;border-radius:20px}.gift{padding:0 0 24px;overflow:hidden}.gift>div:last-child{padding:0 16px}.gift img{border-radius:0}}
+@media (max-width:899px){.buy-h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+@media (min-width:900px){
+  :root{--pad:32px}
+  .sec{padding:72px 0}
+  .h2{font-size:48px;line-height:1.08;letter-spacing:-.025em}
+  .lead{font-size:20px}
+  .burger{display:none}
+  .logo{margin-right:0}
+  .nav{display:flex;gap:8px;margin:0 auto}
+  .nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;color:var(--haze);text-decoration:none;font-size:16px;border-radius:999px;transition:color .2s,background-color .2s}
+  .nav a:hover{color:var(--fg);background:var(--surface)}
+  .hdr-in{height:64px}
+  .menu{display:none}
+  .hero-in{grid-template-columns:1fr minmax(0,640px);align-items:center;gap:56px;padding-block:40px 64px}
+  .hero-media{order:0}
+  .hero h1{font-size:60px;line-height:1.05;letter-spacing:-.03em}
+  .hero .sub{font-size:20px;max-width:34ch;margin-top:16px}
+  .hero .btn{width:auto;margin-top:32px}
+  .hero .small{margin-top:12px}
+  .facts{grid-template-columns:repeat(4,1fr)}
+  .fact{padding:20px 16px;border-bottom:0!important;border-right:1px solid var(--line)}
+  .fact:last-child{border-right:0}
+  .split{grid-template-columns:1fr 1fr;align-items:start;gap:72px;margin-top:48px}
+  .photo{max-width:540px}
+  .colors-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:72px}
+  .stage{margin-top:0;width:fit-content;justify-self:center}
+  .scenes{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;gap:16px}
+  .roles{grid-template-columns:repeat(3,1fr)}
+  .frows{gap:40px}
+  .frow{grid-template-columns:440px 1fr;gap:56px}
+  .frow:nth-child(even){grid-template-columns:1fr 440px}.frow ul{display:grid}.frow:nth-child(even) .frow-media{order:2}
+  .frow h3{font-size:36px}
+  .hero h1 span{display:block}
+  .gift{grid-template-columns:1fr 1fr;gap:48px;padding:32px}
+  #how .steps{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);gap:16px;overflow:visible}
+  .cpills{display:flex;flex-wrap:wrap}
+  .cpill{padding:0 18px 0 14px}
+  .cmp-note{display:none}
+  .cmp{margin-top:48px;max-width:960px}
+  .cmp th,.cmp td{padding:20px 24px}
+  .cmp .usual{display:table-cell}
+  .buy-h{margin-bottom:40px}
+  .buy-grid{grid-template-columns:minmax(0,1fr) 420px;align-items:start;gap:48px}
+  .g-track li{flex-basis:100%}
+  .cards{grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}.card{text-align:center}
+  .card{padding:32px;border:0;border-radius:20px;background:var(--surface)}
+  .faq{margin-top:48px}
+  .closing{padding:24px 0 72px}
+  .closing h2{font-size:80px;line-height:1.02}
+  .ft{padding:64px 0 32px}
+  .ft-grid{grid-template-columns:1fr 1fr 1.4fr;gap:48px}
+  .ft-col{border:0}
+  .ft summary{pointer-events:none}
+  .ft summary .plus{display:none}
+  .ft-bottom{margin-top:48px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+/* компьютер: фото во всю колонку и миниатюры вместо точек — под галереей нет дыры рядом с длинной колонкой покупки (панель 27.10) */
+@media (min-width:900px){.g-track li{flex-basis:100%}
+  .g-dots{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:12px}
+  .g-dot{width:auto;height:auto;aspect-ratio:4/3;border-radius:10px;border:2px solid transparent;background:var(--surface) var(--thumb) center/cover;opacity:.6;transition:opacity .2s,border-color .2s}
+  .g-dot::after{display:none}
+  .g-dot:hover{opacity:.9}.g-dot[aria-current="true"]{opacity:1;border-color:var(--fg)}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header>
-  <div class="wrap bar">
-    <a class="logo" href="#top" aria-label="Yurix home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f1b2d"/><path d="M18 16l14 18 14-18M32 34v16" stroke="#ff7a45" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Yurix
-    </a>
-    <nav aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#how">How we work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="pay-visa" viewBox="0 0 40 26"><rect width="40" height="26" rx="4" fill="#fff"/><text x="20" y="17" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="700" font-style="italic" fill="#1A1F71">VISA</text></symbol>
+  <symbol id="pay-mc" viewBox="0 0 40 26"><rect width="40" height="26" rx="4" fill="#fff"/><circle cx="16.5" cy="13" r="7" fill="#EB001B"/><circle cx="23.5" cy="13" r="7" fill="#F79E1B" fill-opacity=".9"/></symbol>
+  <symbol id="pay-amex" viewBox="0 0 40 26"><rect width="40" height="26" rx="4" fill="#2E77BC"/><text x="20" y="16.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.5" font-weight="700" fill="#fff">AMEX</text></symbol>
+  <symbol id="pay-pp" viewBox="0 0 40 26"><rect width="40" height="26" rx="4" fill="#fff"/><text x="20" y="16.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.5" font-weight="700" font-style="italic" fill="#003087">PayPal</text></symbol>
+  <symbol id="pay-apple" viewBox="0 0 40 26"><rect width="40" height="26" rx="4" fill="#fff"/><text x="20" y="16.5" text-anchor="middle" font-family="-apple-system,Arial,sans-serif" font-size="7.5" font-weight="600" fill="#000">Apple Pay</text></symbol>
+  <symbol id="pay-g" viewBox="0 0 40 26"><rect width="40" height="26" rx="4" fill="#fff"/><text x="20" y="16.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.5" font-weight="600" fill="#3C4043">G Pay</text></symbol>
+</svg>
+
+<div class="promo-bar" data-promo="bar" hidden></div>
+<div class="ann" aria-live="off" data-od-id="announcement">
+  <span class="on" data-f="shipping">Free US shipping on every order</span>
+  <span><b style="font-weight:inherit" data-f="returnsDays">30</b>-day returns</span>
+  <span data-f="tracking">Tracked on every order</span>
+</div>
+
+<header class="hdr" data-od-id="header">
+  <div class="wrap hdr-in">
+    <button class="icon-btn burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <a class="logo" href="index.html" data-od-id="logo">YURIX</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#how">How it works</a><a href="#colors">Colors</a><a href="#size">Size</a><a href="#faq">FAQ</a>
     </nav>
-    <a class="btn" href="#contact">Get in touch</a>
+    <button class="icon-btn cart-btn" type="button" aria-label="Cart, 0 items" data-od-id="cart-button">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+      <span class="cart-count" aria-hidden="true" hidden>0</span>
+    </button>
+    <a class="btn btn-buy pill" href="#buy" data-od-id="header-buy">Buy</a>
+    <div class="menu" id="menu" hidden>
+      <a href="#how">How it works</a><a href="#colors">Colors</a><a href="#size">Size</a><a href="#faq">FAQ</a>
+      <a href="/pages/about-us">About us</a><a href="/pages/track-your-order">Track your order</a><a href="#contact">Contact us</a>
+    </div>
   </div>
 </header>
 
-<main id="top">
-  <div class="hero">
-    <div class="wrap">
-      <span class="eyebrow">E-commerce company</span>
-      <h1>We sell online. <em>We help you sell too.</em></h1>
-      <p>Yurix runs stores on Amazon, eBay and Shopify, and shares what works with sellers and brands through practical e-commerce consulting.</p>
-      <div class="ctas">
-        <a class="btn" href="#contact">Book a consultation</a>
-        <a class="btn ghost" href="#services">Our services</a>
-      </div>
-      <div class="platforms" aria-label="Platforms we work with">
-        <span class="chip">Amazon</span>
-        <span class="chip">eBay</span>
-        <span class="chip">Shopify</span>
-      </div>
-    </div>
-  </div>
-
-  <section id="services">
-    <div class="wrap">
-      <div class="head">
-        <span class="eyebrow">Services</span>
-        <h2>Everything online retail needs</h2>
-        <p>From marketplace listings to your own branded store, we cover the full path from product to customer.</p>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg></div>
-          <h3>Amazon</h3>
-          <p>Product listings, catalog management and day-to-day store operations on Amazon.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
-          <h3>eBay</h3>
-          <p>Selling on eBay with clear listings, competitive pricing and reliable fulfillment.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></div>
-          <h3>Shopify</h3>
-          <p>Our own branded Shopify stores: design, product pages, catalog and launch.</p>
-        </article>
-        <article class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></div>
-          <h3>Consulting</h3>
-          <p>One-on-one advice for sellers: choosing a channel, launching a store and growing sales.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="how" class="soft">
-    <div class="wrap">
-      <div class="head">
-        <span class="eyebrow">How we work</span>
-        <h2>Simple, hands-on, practical</h2>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <h3>Talk</h3>
-          <p>Tell us about your products, goals and where you sell today. We listen first.</p>
-        </div>
-        <div class="step">
-          <h3>Plan</h3>
-          <p>We pick the right channels and lay out clear next steps, based on what works in our own stores.</p>
-        </div>
-        <div class="step">
-          <h3>Launch &amp; grow</h3>
-          <p>Listings, store setup and ongoing support, so your business keeps moving forward.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap about">
+<main id="main">
+  <section class="hero" data-od-id="hero">
+    <div class="wrap hero-in">
       <div>
-        <div class="head" style="margin-bottom:24px">
-          <span class="eyebrow">About Yurix</span>
-          <h2>Sellers first, advisors second</h2>
-        </div>
-        <p>Yurix is an e-commerce and online retail company. We sell products every day on Amazon, eBay and our own Shopify stores.</p>
-        <p>That daily practice is what we bring to our consulting clients: real experience from real stores, not theory.</p>
+        <h1 data-od-id="hero-title"><span>It floats.</span> <span>It glows.</span> <span>It spins.</span></h1>
+        <p class="sub">A levitating UFO lamp on a glowing galaxy base. Turn any desk into a little piece of space.</p>
+        <button class="btn btn-buy" type="button" data-add data-od-id="hero-cta">Add to cart</button>
+        <p class="small"><span data-f="price">$279.00</span> · Free US shipping · <span data-f="returnsDays">30</span>-day returns</p>
+        <a class="hero-rv" href="#reviews" data-hero-rv></a>
+        <p class="promo-hero" data-promo="hero" hidden></p>
       </div>
-      <ul class="list">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Multichannel selling: marketplaces and own stores</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Advice grounded in our own day-to-day sales</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Direct contact, quick and clear answers</li>
+      <div class="hero-media">
+        <div class="halo" aria-hidden="true"></div>
+        <img src="img/hero-purple-800.webp" srcset="img/hero-purple-480.webp 480w, img/hero-purple-800.webp 800w, img/hero-purple-1200.webp 1200w, img/hero-purple-1600.webp 1600w, img/hero-purple-2400.webp 2400w" sizes="(min-width: 900px) 640px, calc(100vw - 32px)" width="1600" height="1200" fetchpriority="high" alt="A silver UFO hovers above a purple, glowing galaxy base">
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="At a glance" data-od-id="fact-strip">
+    <div class="wrap">
+      <ul class="facts">
+        <li class="fact" data-od-id="fact-floats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 9a4 4 0 0 1 8 0"/><ellipse cx="12" cy="10" rx="8.5" ry="2.6"/><path d="M9 15v1.5M15 15v1.5"/><path d="M5 20.5h14"/></svg><div><b>Floats</b><span>held up by magnets</span></div></li>
+        <li class="fact" data-od-id="fact-glows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><div><b>Glows</b><span>the UFO lights up in the air</span></div></li>
+        <li class="fact" data-od-id="fact-touch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 10.5a1.5 1.5 0 0 1 3 0V12m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-.6a6 6 0 0 1-5-2.7L4.2 15.6a1.5 1.5 0 0 1 2.5-1.7L9 16"/></svg><div><b>Touch</b><span>to change the base color</span></div></li>
+        <li class="fact" data-od-id="fact-spins"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4h-4"/></svg><div><b>Spins</b><span>with a gentle tap</span></div></li>
       </ul>
     </div>
   </section>
 
-  <section id="contact" style="padding-top:0">
+  <section class="sec" id="scenes" data-od-id="scenes">
     <div class="wrap">
-      <div class="contact">
-        <div>
-          <h2>Let's talk about your business</h2>
-          <p>Questions, partnerships or a consultation: write or call, we reply quickly.</p>
+      <h2 class="h2">Made for the spots you love</h2>
+      <div class="scenes">
+        <figure class="scene"><img src="img/sc-setup-800.webp" srcset="img/sc-setup-480.webp 480w, img/sc-setup-800.webp 800w, img/sc-setup-1200.webp 1200w, img/sc-setup-1600.webp 1600w, img/sc-setup-2400.webp 2400w" sizes="(min-width: 900px) 280px, 78vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The UFO lamp glowing green next to a keyboard and headphones"><p>Your gaming setup<span>A glow that steals the show</span></p></figure>
+        <figure class="scene"><img src="img/sc-night-800.webp" srcset="img/sc-night-480.webp 480w, img/sc-night-800.webp 800w, img/sc-night-1200.webp 1200w, img/sc-night-1600.webp 1600w, img/sc-night-2400.webp 2400w" sizes="(min-width: 900px) 280px, 78vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The UFO lamp glowing pink on a bedside table"><p>Next to your bed<span>Soft light for slow evenings</span></p></figure>
+        <figure class="scene"><img src="img/sc-shelf-800.webp" srcset="img/sc-shelf-480.webp 480w, img/sc-shelf-800.webp 800w, img/sc-shelf-1200.webp 1200w, img/sc-shelf-1600.webp 1600w, img/sc-shelf-2400.webp 2400w" sizes="(min-width: 900px) 280px, 78vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The UFO lamp on a wooden shelf with books and a plant"><p>On a shelf<span>The piece guests ask about</span></p></figure>
+        <figure class="scene"><img src="img/sc-white-800.webp" srcset="img/sc-white-480.webp 480w, img/sc-white-800.webp 800w, img/sc-white-1200.webp 1200w, img/sc-white-1600.webp 1600w, img/sc-white-2400.webp 2400w" sizes="(min-width: 900px) 280px, 78vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The UFO lamp in soft white light on a dark stone surface"><p>On your desk<span>Calm white light when you work</span></p></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="details" data-od-id="features">
+    <div class="wrap">
+      <h2 class="h2">Little details, big wow</h2>
+      <div class="frows">
+        <div class="frow"><div class="frow-media"><img src="img/sc-float-800.webp" srcset="img/sc-float-480.webp 480w, img/sc-float-800.webp 800w, img/sc-float-1200.webp 1200w, img/sc-float-1600.webp 1600w, img/sc-float-2400.webp 2400w" sizes="(min-width: 900px) 600px, calc(100vw - 32px)" width="1600" height="1200" loading="lazy" decoding="async" alt="Side view of the UFO hovering above the glowing base, a clear gap between them"><video class="loop" data-src="video/float.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+          <div><h3>Real levitation. No strings.</h3><p>Magnets hold the UFO in mid-air above the base. Nothing touches it, so it looks like a tiny spaceship hovering on your desk.</p><ul><li>Magnets in the base hold it up.</li><li>Nothing touches the UFO.</li><li>It lights up as it floats.</li></ul></div></div>
+        <div class="frow"><div class="frow-media"><img src="img/levitate-800.webp" srcset="img/levitate-480.webp 480w, img/levitate-800.webp 800w, img/levitate-1200.webp 1200w, img/levitate-1600.webp 1600w, img/levitate-2400.webp 2400w" sizes="(min-width: 900px) 600px, calc(100vw - 32px)" width="1600" height="1191" loading="lazy" decoding="async" alt="A finger about to tap the floating UFO"></div>
+          <div><h3>Give it a spin</h3><p>A gentle tap and the UFO turns slowly and quietly above the base.</p><ul><li>One gentle tap starts it.</li><li>It turns slowly and quietly.</li><li>You can tap it again at any time.</li></ul></div></div>
+        <div class="frow"><div class="frow-media"><img src="img/sc-macro-800.webp" srcset="img/sc-macro-480.webp 480w, img/sc-macro-800.webp 800w, img/sc-macro-1200.webp 1200w, img/sc-macro-1600.webp 1600w, img/sc-macro-2400.webp 2400w" sizes="(min-width: 900px) 600px, calc(100vw - 32px)" width="1600" height="1200" loading="lazy" decoding="async" alt="Close-up of the glowing windows around the UFO rim"></div>
+          <div><h3>Lights in every window</h3><p>The little windows around the UFO glow while it floats. Power reaches it wirelessly from the base.</p><ul><li>The windows glow as it floats.</li><li>There are no wires running to the UFO.</li><li>Touch the base to change the color.</li></ul></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="colors" data-od-id="colors">
+    <div class="wrap colors-grid">
+      <div>
+        <h2 class="h2" data-od-id="colors-title">Set the mood with a touch</h2>
+        <p class="lead">Touch the base for slowly shifting colors. Touch again to keep the one you like.</p>
+        <div class="cpills" role="radiogroup" aria-label="Preview light color" data-colors>
+          <button type="button" class="cpill" role="radio" aria-checked="false" tabindex="-1" style="--c:oklch(.78 .19 145)"><i aria-hidden="true"></i>Green</button>
+          <button type="button" class="cpill" role="radio" aria-checked="false" tabindex="-1" style="--c:oklch(.68 .17 255)"><i aria-hidden="true"></i>Blue</button>
+          <button type="button" class="cpill" role="radio" aria-checked="true" tabindex="0" style="--c:oklch(.72 .2 340)"><i aria-hidden="true"></i>Pink</button>
+          <button type="button" class="cpill" role="radio" aria-checked="false" tabindex="-1" style="--c:oklch(.6 .2 300)"><i aria-hidden="true"></i>Violet</button>
         </div>
-        <div class="lines">
-          <a class="line" href="mailto:info@yurix.info">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-            <span><small>Email</small><strong>info@yurix.info</strong></span>
-          </a>
-          <a class="line" href="tel:+16462291140">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
-            <span><small>Phone</small><strong>+1 (646) 229-1140</strong></span>
-          </a>
+        <p class="small note">Tap a color to preview it. Every lamp does all of these colors. Colors may look slightly different on your screen.</p>
+      </div>
+      <div class="stage" data-od-id="colors-photo">
+        <div class="cstack" data-cstack><img aria-hidden="true" src="img/green-800.webp" srcset="img/green-480.webp 480w, img/green-800.webp 800w, img/green-1200.webp 1200w, img/green-1600.webp 1600w, img/green-2400.webp 2400w" sizes="(min-width: 900px) 480px, calc(100vw - 32px)" width="1600" height="1413" loading="lazy" decoding="async" alt="The galaxy base glowing green with the UFO on top"><img aria-hidden="true" src="img/blue-800.webp" srcset="img/blue-480.webp 480w, img/blue-800.webp 800w, img/blue-1200.webp 1200w, img/blue-1600.webp 1600w, img/blue-2400.webp 2400w" sizes="(min-width: 900px) 480px, calc(100vw - 32px)" width="1600" height="1413" loading="lazy" decoding="async" alt="The galaxy base glowing blue with the UFO on top"><img class="on" src="img/pink-800.webp" srcset="img/pink-480.webp 480w, img/pink-800.webp 800w, img/pink-1200.webp 1200w, img/pink-1600.webp 1600w, img/pink-2400.webp 2400w" sizes="(min-width: 900px) 480px, calc(100vw - 32px)" width="1600" height="1413" loading="lazy" decoding="async" alt="The galaxy base glowing pink with the UFO on top"><img aria-hidden="true" src="img/violet-800.webp" srcset="img/violet-480.webp 480w, img/violet-800.webp 800w, img/violet-1200.webp 1200w, img/violet-1600.webp 1600w, img/violet-2400.webp 2400w" sizes="(min-width: 900px) 480px, calc(100vw - 32px)" width="1600" height="1413" loading="lazy" decoding="async" alt="The galaxy base glowing violet with the UFO on top"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="gift" data-od-id="gift">
+    <div class="wrap">
+      <div class="gift">
+        <div><img src="img/sc-friends-800.webp" srcset="img/sc-friends-480.webp 480w, img/sc-friends-800.webp 800w, img/sc-friends-1200.webp 1200w, img/sc-friends-1600.webp 1600w, img/sc-friends-2400.webp 2400w" sizes="(min-width: 900px) 560px, calc(100vw - 64px)" width="1600" height="1200" loading="lazy" decoding="async" alt="Friends reaching to spin the UFO"></div>
+        <div>
+          <h2 class="h2">The gift that makes people ask "how?"</h2>
+          <p>For the space fan, the gamer, or the friend who has everything. Small enough to wrap, fun enough to keep on the desk.</p>
+          <button class="btn btn-buy" type="button" data-add data-od-id="gift-cta">Add to cart</button>
+        </div>
+      </div>
+      <div class="scenes roles" data-od-id="gift-roles">
+        <figure class="scene"><img src="img/sc-spacefan-800.webp" srcset="img/sc-spacefan-480.webp 480w, img/sc-spacefan-800.webp 800w, img/sc-spacefan-1200.webp 1200w, img/sc-spacefan-1600.webp 1600w, img/sc-spacefan-2400.webp 2400w" sizes="(min-width: 900px) 380px, 78vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The UFO lamp glowing blue-violet next to a small brass telescope and books"><p>For the space fan<span>A tiny UFO that really floats over a galaxy.</span></p></figure>
+        <figure class="scene"><img src="img/sc-gamer-800.webp" srcset="img/sc-gamer-480.webp 480w, img/sc-gamer-800.webp 800w, img/sc-gamer-1200.webp 1200w, img/sc-gamer-1600.webp 1600w, img/sc-gamer-2400.webp 2400w" sizes="(min-width: 900px) 380px, 78vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The UFO lamp glowing green next to a game controller and a keyboard"><p>For the gamer<span>Shifting colors right next to the controller.</span></p></figure>
+        <figure class="scene"><img src="img/sc-yourself-800.webp" srcset="img/sc-yourself-480.webp 480w, img/sc-yourself-800.webp 800w, img/sc-yourself-1200.webp 1200w, img/sc-yourself-1600.webp 1600w, img/sc-yourself-2400.webp 2400w" sizes="(min-width: 900px) 380px, 78vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The UFO lamp glowing pink on a side table next to a mug and an armchair"><p>For yourself<span>You looked at it twice. That counts.</span></p></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec rb" id="ribbon" aria-labelledby="rb-title" data-od-id="ribbon">
+    <div class="wrap"><h2 class="h2" id="rb-title">Your desk. Your glow. Your <em>orbit</em>.</h2></div>
+    <div class="rb-rows"><ul class="rb-track rb-l"><li><img src="img/sc-woman-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="A woman smiling at the floating lamp on her desk"></li><li><img src="img/sc-day-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="The lamp on a light oak desk in daylight"></li><li><img src="img/sc-bedside-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="The lamp on a bedside table"></li><li><img src="img/sc-console-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="The lamp on a TV console"></li><li><img src="img/sc-woman-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="" aria-hidden="true"></li><li><img src="img/sc-day-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="" aria-hidden="true"></li><li><img src="img/sc-bedside-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="" aria-hidden="true"></li><li><img src="img/sc-console-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="" aria-hidden="true"></li></ul><ul class="rb-track rb-r"><li><img src="img/sc-window-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="The lamp on a windowsill at dusk"></li><li><img src="img/sc-macro-base-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="Close-up of the glowing galaxy base"></li><li><img src="img/sc-offon-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="The lamp off and then plugged in on the same desk"></li><li><img src="img/sc-step-touch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="A finger touching the glowing base"></li><li><img src="img/sc-window-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="" aria-hidden="true"></li><li><img src="img/sc-macro-base-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="" aria-hidden="true"></li><li><img src="img/sc-offon-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="" aria-hidden="true"></li><li><img src="img/sc-step-touch-480.webp" width="480" height="360" loading="lazy" decoding="async" alt="" aria-hidden="true"></li></ul></div>
+  </section>
+
+  <section class="sec" id="how" data-od-id="how-it-works">
+    <div class="wrap">
+      <h2 class="h2" data-od-id="how-title">Set up in three steps</h2>
+      <ol class="steps">
+        <li class="step" data-od-id="step-plug"><img src="img/sc-step-plug-800.webp" srcset="img/sc-step-plug-480.webp 480w, img/sc-step-plug-800.webp 800w, img/sc-step-plug-1200.webp 1200w, img/sc-step-plug-1600.webp 1600w, img/sc-step-plug-2400.webp 2400w" sizes="(min-width: 900px) 380px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="A hand plugging the cable into the glowing base"><div class="step-t"><span class="num" aria-hidden="true">1</span><div><h3>Plug it in</h3><p>Plug the cable into the base and the wall. It lights up.</p></div></div></li>
+        <li class="step" data-od-id="step-float"><img src="img/sc-step-float-800.webp" srcset="img/sc-step-float-480.webp 480w, img/sc-step-float-800.webp 800w, img/sc-step-float-1200.webp 1200w, img/sc-step-float-1600.webp 1600w, img/sc-step-float-2400.webp 2400w" sizes="(min-width: 900px) 380px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="A hand holding the UFO above the center of the base"><div class="step-t"><span class="num" aria-hidden="true">2</span><div><h3>Let it float</h3><p>Hold the UFO above the center of the base and let go when it balances.</p></div></div></li>
+        <li class="step" data-od-id="step-touch"><img src="img/sc-step-touch-800.webp" srcset="img/sc-step-touch-480.webp 480w, img/sc-step-touch-800.webp 800w, img/sc-step-touch-1200.webp 1200w, img/sc-step-touch-1600.webp 1600w, img/sc-step-touch-2400.webp 2400w" sizes="(min-width: 900px) 380px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="A finger touching the base while the UFO floats"><div class="step-t"><span class="num" aria-hidden="true">3</span><div><h3>Touch and tap</h3><p>Touch the base to change colors. Tap the UFO to spin it.</p></div></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="size" data-od-id="size">
+    <div class="wrap">
+      <h2 class="h2" data-od-id="size-title">Small enough for any desk</h2>
+      <p class="lead">It was taken apart, layer by layer. The five parts are shown at their true proportions.</p>
+      <div class="split split-rev">
+        <figure class="xview" data-od-id="size-drawing">
+          <img src="img/sc-exploded-800.webp" srcset="img/sc-exploded-480.webp 480w, img/sc-exploded-800.webp 800w, img/sc-exploded-1200.webp 1200w" sizes="(min-width: 900px) 540px, calc(100vw - 32px)" width="1600" height="1200" loading="lazy" decoding="async" alt="The lamp taken apart in mid-air, top to bottom: chrome dome, light ring, magnet, galaxy panel and the square base">
+          <svg class="xdims" viewBox="0 0 1448 1086" aria-hidden="true">
+            <path class="dim" d="M560 200H885M560 190v20M885 190v20"/>
+            <text x="722" y="172" text-anchor="middle">Ø 1.5 in (3.8 cm)</text>
+            <path class="dim" d="M245 1012H1195M245 1002v20M1195 1002v20"/>
+            <text x="720" y="1058" text-anchor="middle">4.25 in (10.8 cm)</text>
+            <path class="dim ext" d="M1200 765H1248M1200 955H1248"/>
+            <path class="dim" d="M1240 765V955M1230 765h20M1230 955h20"/>
+            <text x="1240" y="738" text-anchor="middle">0.8 in (2.1 cm)</text>
+            <g class="n">
+              <path class="lead" d="M190 270H640M190 385H575M190 495H645M190 612H345M190 860H250"/>
+              <circle cx="150" cy="270" r="30"/><text x="150" y="282">1</text>
+              <circle cx="150" cy="385" r="30"/><text x="150" y="397">2</text>
+              <circle cx="150" cy="495" r="30"/><text x="150" y="507">3</text>
+              <circle cx="150" cy="612" r="30"/><text x="150" y="624">4</text>
+              <circle cx="150" cy="860" r="30"/><text x="150" y="872">5</text>
+            </g>
+          </svg>
+        </figure>
+        <div>
+          <ol class="layers">
+            <li><i>1</i><div><b>Chrome dome</b><span>Polished ABS shell, 1.5 in (3.8 cm) across.</span></div></li>
+            <li><i>2</i><div><b>Light ring</b><span>The rim with white windows that glow while the UFO floats.</span></div></li>
+            <li><i>3</i><div><b>Magnet</b><span>Holds the UFO in the air. Nothing touches the base.</span></div></li>
+            <li><i>4</i><div><b>Galaxy panel</b><span>The printed top. White light, shifting colors, or one color you pick.</span></div></li>
+            <li><i>5</i><div><b>Base</b><span>4.25 × 4.25 × 0.8 in (10.8 × 10.8 × 2.1 cm). Plugs into the wall, US plug.</span></div></li>
+          </ol>
+          <p class="size-line">Put together: a 1 in (2.5 cm) UFO over a coaster-sized base. Weight 1.4 lb.</p>
         </div>
       </div>
     </div>
   </section>
+
+  <section class="sec" id="buy" data-od-id="buy">
+    <div class="wrap">
+      <h2 class="h2 buy-h" data-od-id="buy-title">Get your Yurix lamp</h2>
+      <div class="buy-grid">
+        <div class="gal" data-gallery data-od-id="buy-gallery">
+          <div class="g-view">
+            <ul class="g-track" tabindex="0" aria-label="Product photos">
+              <li><img src="img/hero-purple-800.webp" srcset="img/hero-purple-480.webp 480w, img/hero-purple-800.webp 800w, img/hero-purple-1200.webp 1200w, img/hero-purple-1600.webp 1600w, img/hero-purple-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="A silver UFO hovers above a purple, glowing galaxy base"></li>
+              <li><img src="img/sc-desk-800.webp" srcset="img/sc-desk-480.webp 480w, img/sc-desk-800.webp 800w, img/sc-desk-1200.webp 1200w, img/sc-desk-1600.webp 1600w, img/sc-desk-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="On a desk at night next to a coffee mug"></li>
+              <li><img src="img/sc-offon-800.webp" srcset="img/sc-offon-480.webp 480w, img/sc-offon-800.webp 800w, img/sc-offon-1200.webp 1200w, img/sc-offon-1600.webp 1600w, img/sc-offon-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The same desk twice: on top the lamp is off and the UFO rests on the dark base; below it is plugged in, the UFO floats and the base glows"><span class="g-pill l">Power off</span><span class="g-pill r">Plugged in: it floats</span></li>
+              <li><img src="img/sc-float-800.webp" srcset="img/sc-float-480.webp 480w, img/sc-float-800.webp 800w, img/sc-float-1200.webp 1200w, img/sc-float-1600.webp 1600w, img/sc-float-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The UFO hovering above the base, side view"><p class="g-cap">No strings. Just <em>magnets</em>.</p></li>
+              <li><img src="img/levitate-800.webp" srcset="img/levitate-480.webp 480w, img/levitate-800.webp 800w, img/levitate-1200.webp 1200w, img/levitate-1600.webp 1600w, img/levitate-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1191" loading="lazy" decoding="async" alt="A finger about to tap the floating UFO"><p class="g-cap">Tap it. Watch it <em>spin</em>.</p></li>
+              <li><img src="img/sc-setup-800.webp" srcset="img/sc-setup-480.webp 480w, img/sc-setup-800.webp 800w, img/sc-setup-1200.webp 1200w, img/sc-setup-1600.webp 1600w, img/sc-setup-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Glowing green next to a keyboard"><p class="g-cap">Made for your <em>setup</em>.</p></li>
+              <li><img src="img/sc-night-800.webp" srcset="img/sc-night-480.webp 480w, img/sc-night-800.webp 800w, img/sc-night-1200.webp 1200w, img/sc-night-1600.webp 1600w, img/sc-night-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Glowing pink on a bedside table"><p class="g-cap">Pick a color. <em>Keep it</em>.</p></li>
+              <li><img src="img/sc-shelf-800.webp" srcset="img/sc-shelf-480.webp 480w, img/sc-shelf-800.webp 800w, img/sc-shelf-1200.webp 1200w, img/sc-shelf-1600.webp 1600w, img/sc-shelf-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="On a shelf with books and a plant"><p class="g-cap">Coaster size. Fits any <em>shelf</em>.</p></li>
+              <li><img src="img/sc-white-800.webp" srcset="img/sc-white-480.webp 480w, img/sc-white-800.webp 800w, img/sc-white-1200.webp 1200w, img/sc-white-1600.webp 1600w, img/sc-white-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Soft white light on a stone surface"><p class="g-cap">Soft <em>white</em> light, too.</p></li>
+              <li><img src="img/sc-macro-800.webp" srcset="img/sc-macro-480.webp 480w, img/sc-macro-800.webp 800w, img/sc-macro-1200.webp 1200w, img/sc-macro-1600.webp 1600w, img/sc-macro-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Close-up of the glowing UFO windows"><p class="g-cap">Every window <em>glows</em>.</p></li>
+              <li><img src="img/sc-day-800.webp" srcset="img/sc-day-480.webp 480w, img/sc-day-800.webp 800w, img/sc-day-1200.webp 1200w, img/sc-day-1600.webp 1600w, img/sc-day-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="The lamp on a light oak desk in daylight"><p class="g-cap">Looks good by <em>day</em>, too.</p></li>
+              <li><img src="img/sc-macro-base-800.webp" srcset="img/sc-macro-base-480.webp 480w, img/sc-macro-base-800.webp 800w, img/sc-macro-base-1200.webp 1200w, img/sc-macro-base-1600.webp 1600w, img/sc-macro-base-2400.webp 2400w" sizes="(min-width: 900px) 668px, 80vw" width="1600" height="1200" loading="lazy" decoding="async" alt="Close-up of the glowing galaxy base"><p class="g-cap">A galaxy on every <em>side</em>.</p></li>
+            </ul>
+            <button class="g-arrow g-prev" type="button" aria-label="Previous photo"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="g-arrow g-next" type="button" aria-label="Next photo"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div class="g-dots"><button class="g-dot" type="button" aria-label="Photo 1 of 12"></button><button class="g-dot" type="button" aria-label="Photo 2 of 12"></button><button class="g-dot" type="button" aria-label="Photo 3 of 12"></button><button class="g-dot" type="button" aria-label="Photo 4 of 12"></button><button class="g-dot" type="button" aria-label="Photo 5 of 12"></button><button class="g-dot" type="button" aria-label="Photo 6 of 12"></button><button class="g-dot" type="button" aria-label="Photo 7 of 12"></button><button class="g-dot" type="button" aria-label="Photo 8 of 12"></button><button class="g-dot" type="button" aria-label="Photo 9 of 12"></button><button class="g-dot" type="button" aria-label="Photo 10 of 12"></button><button class="g-dot" type="button" aria-label="Photo 11 of 12"></button><button class="g-dot" type="button" aria-label="Photo 12 of 12"></button></div><p class="g-count" aria-live="polite"><span>1</span> / 12</p>
+        </div>
+        <div class="info" data-od-id="buy-info">
+          <div class="info-top"><p class="pname" data-f="product">Levitating UFO Lamp</p><p class="price" data-f="price">$279.00</p></div>
+          <p class="variant">Galaxy base · US plug</p>
+          <ul class="checks" data-od-id="buy-checks"><li><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Floats in mid-air with nothing holding it up</span></li><li><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Touch the base: white, shifting colors, or one color you keep</span></li><li><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tap the UFO to make it spin</span></li><li><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Coaster size, for a desk, shelf or bedside table</span></li><li><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A gift for space fans and gamers</span></li></ul>
+          <div class="promo-box" data-promo="box" hidden></div>
+          <button class="btn btn-buy btn-lg" type="button" data-add data-od-id="add-to-cart"><span>Add to cart · <span data-f="price">$279.00</span></span></button>
+<div class="promo-after" data-promo="after" hidden></div>
+          <p class="small">Free tracked shipping to the US · Delivery in 7–10 business days · <span data-f="returnsDays">30</span>-day returns</p>
+          <div class="acc">
+            <details data-od-id="acc-specs"><summary>Specs<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+              <div class="body"><dl class="specs">
+                <dt>UFO</dt><dd>Ø 3.8 cm (1.5 in), 2.5 cm (1 in) tall</dd>
+                <dt>Base</dt><dd>10.8 × 10.8 × 2.1 cm (4.25 × 4.25 × 0.8 in)</dd>
+                <dt>Weight</dt><dd>650 g (1.4 lb)</dd>
+                <dt>Material</dt><dd>ABS plastic</dd>
+                <dt>Power</dt><dd>Plugs into the wall, US plug</dd>
+                <dt>Light</dt><dd>White, shifting colors, or one fixed color</dd>
+                <dt>Note</dt><dd>Contains magnets. Not a toy. Keep away from water, heat, and young children.</dd>
+              </dl></div>
+            </details>
+            <details data-od-id="acc-box"><summary>What's in the box<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>The UFO and the galaxy base with US plug.</p></div></details>
+            <details data-od-id="acc-shipping"><summary>Shipping<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>Free shipping on every US order. Tracking included. Delivery takes 7–10 business days. See our <a href="/policies/shipping-policy">Shipping Policy</a> for details.</p></div></details>
+            <details data-od-id="acc-returns"><summary>Returns<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p><span data-f="returnsDays">30</span> days from delivery, unused and in the original packaging. Return postage is paid by you unless the item is faulty, damaged or not what you ordered. <a href="/policies/refund-policy">Refund policy</a>.</p></div></details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="reviews" data-reviews hidden aria-labelledby="reviews-title" data-od-id="reviews"></section>
+
+  <section class="sec" aria-labelledby="order-title" data-od-id="order-trust">
+    <div class="wrap">
+      <h2 class="h2" id="order-title">Order without the guesswork</h2>
+      <div class="cards">
+        <div class="card" data-od-id="card-shipping"><h3>Free tracked shipping</h3><p>All orders shipped to the US are free, include tracking, and arrive in 7–10 business days.</p></div>
+        <div class="card" data-od-id="card-returns"><h3><span data-f="returnsDays">30</span>-day returns</h3><p>Not right for you? Send it back unused within <span data-f="returnsDays">30</span> days.</p></div>
+        <div class="card" data-od-id="card-people"><h3>Answers by email</h3><p>Email <a data-mail data-f="email" href="mailto:info@yurix.info">info@yurix.info</a>. <span data-f="reply">We reply within 24 hours on business days</span>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" data-od-id="faq">
+    <div class="wrap">
+      <h2 class="h2" data-od-id="faq-title">Questions, answered</h2>
+      <p class="lead">Short answers before you order. Anything else, email us.</p>
+      <div class="faq-row"><div class="faq">
+        <details><summary>How big is it?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>The base is 4.25 × 4.25 in (10.8 cm) and the UFO is 1.5 in (3.8 cm) across.</p></div></details>
+        <details><summary>Is it hard to make it float?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>Hold the UFO above the center of the base and let go when it balances. It may take a few tries the first time.</p></div></details>
+        <details><summary>Does it have magnets?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>Yes. Magnets in the base hold the UFO in the air.</p></div></details>
+        <details><summary>What happens if the power goes off?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>The UFO settles onto the base.</p></div></details>
+        <details><summary>Does it need batteries?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>No. The base plugs into the wall and powers the UFO without wires.</p></div></details>
+        <details><summary>Can I keep one color?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>Yes. Touch the base to start the color change. Touch it again to lock in your favorite color.</p></div></details>
+        <details><summary>How much is shipping?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>Shipping is free for all US orders, all of which are tracked. Delivery takes 7–10 business days. Please see our <a href="/policies/shipping-policy">Shipping Policy</a> for more details.</p></div></details>
+        <details><summary>Can I return it?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>Yes, within <span data-f="returnsDays">30</span> days of delivery, unused and in the original packaging. See how in our <a href="/policies/refund-policy">Refund policy</a>.</p></div></details>
+        <details><summary>Who pays for return shipping?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>You do, unless the item was faulty, damaged, or not what you ordered. Then we cover it.</p></div></details>
+        <details><summary>How do I reach you?<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="body"><p>Email <a data-mail data-f="email" href="mailto:info@yurix.info">info@yurix.info</a>. <span data-f="hours">Mon–Fri 9:00 AM–6:00 PM ET</span>. <span data-f="reply">We reply within 24 hours on business days</span>.</p></div></details>
+      </div>
+      <aside class="faq-help"><h3>Still have a question?</h3><p>Email <a data-mail data-f="email" href="mailto:info@yurix.info">info@yurix.info</a>.</p><p><span data-f="reply">We reply within 24 hours on business days</span>.</p><p><span data-f="hours">Mon–Fri 9:00 AM–6:00 PM ET</span></p></aside></div>
+    </div>
+  </section>
+
+  <section class="closing" data-od-id="closing">
+    <div class="wrap">
+      <h2>Your desk, now in orbit.</h2>
+      <p>A gift for anyone who looks up at night.</p>
+      <button class="btn btn-buy cta" type="button" data-add data-od-id="closing-cta">Add to cart</button>
+      <p class="small"><span data-f="price">$279.00</span> · Free US shipping</p>
+    </div>
+  </section>
 </main>
 
-<footer>
+<footer class="ft" data-od-id="footer">
   <div class="wrap">
-    <span>© 2026 Yurix. E-commerce &amp; online retail.</span>
-    <span><a href="mailto:info@yurix.info">info@yurix.info</a> · <a href="tel:+16462291140">+1 (646) 229-1140</a></span>
+    <div class="ft-grid">
+      <div class="ft-col"><details><summary>Information<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul>
+        <li><a href="/pages/about-us">About us</a></li><li><a href="/company.html">Company</a></li><li><a href="/pages/contact">Contact us</a></li><li><a href="#faq">FAQ</a></li><li><a href="/pages/track-your-order">Track your order</a></li><li><a href="product.html">The lamp</a></li>
+      </ul></details></div>
+      <div class="ft-col"><details><summary>Policies<svg class="plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul>
+        <li><a href="/policies/refund-policy">Refund policy</a></li><li><a href="/policies/shipping-policy">Shipping policy</a></li><li><a href="/policies/terms-of-service">Terms of service</a></li><li><a href="/policies/contact-information">Contact information</a></li>
+      </ul></details></div>
+      <div class="ft-col" id="contact" data-od-id="footer-business"><h2>Business information</h2><div class="ft-biz">
+        <p><a data-mail data-f="email" href="mailto:info@yurix.info">info@yurix.info</a></p>
+        <p><a href="tel:+16462291140">+1 (646) 229-1140</a></p>
+        <p data-f="hours">Mon–Fri 9:00 AM–6:00 PM ET</p>
+        <p><span data-f="reply">We reply within 24 hours on business days</span>.</p>
+      </div></div>
+    </div>
+    <div class="ft-bottom">
+      <p class="small">&copy; 2026 Yurix</p>
+    </div>
   </div>
 </footer>
 
+<div class="sbar" aria-hidden="true" inert><img src="img/sc-desk-480.webp" width="48" height="36" alt=""><p class="t">Levitating UFO Lamp<span data-f="price">$279.00</span></p><button class="btn btn-buy" type="button" data-add>Add to cart</button></div>
+<div class="scrim" data-cart-close></div>
+<aside class="cart is-empty" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" data-od-id="cart-drawer">
+  <div class="cart-head"><h2 id="cart-title">Your cart</h2><button class="icon-btn cart-x" type="button" aria-label="Close cart" data-cart-close><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div>
+  <div class="cart-main">
+    <ul class="cart-lines"></ul>
+    <p class="cart-msg cart-up" hidden></p>
+    <p class="cart-msg cart-cap" hidden>Up to 10 per order.</p>
+    <p class="cart-msg cart-err" role="alert" hidden>Something went wrong. Please try again.</p>
+    <div class="cart-empty"><p>Your cart is empty.</p><button class="btn btn-ghost" type="button" data-cart-close>Continue shopping</button></div>
+  </div>
+  <div class="cart-foot">
+    <div class="cart-row"><span>Subtotal</span><span class="cart-total">$0.00</span></div>
+    <ul><li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg><span data-f="shipping">Free US shipping on every order</span></li><li><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg><span><span data-f="returnsDays">30</span>-day returns</span></li></ul>
+    <a class="btn btn-buy btn-lg" href="mailto:info@yurix.info?subject=Order%3A%20Levitating%20UFO%20Lamp" data-od-id="checkout">Order by email</a>
+  </div>
+</aside>
+<p class="sr-only" aria-live="polite" id="cart-live"></p>
+
+<!-- Promo kit моно-сайта (Андре 23.10: «все приёмы, которые увеличивают продажи»). Каждый приём включается в PROMO и
+     показывается ТОЛЬКО с источником данных (src) и, где есть срок, с настоящей датой конца (ends, ISO с часовым поясом).
+     Без src или после ends приём не выводится. Почему: ложные таймеры/остатки/«было» — обман по FTC Act §5 и правилам цен,
+     и misrepresentation в Google Merchant Center (блок аккаунта). Подключение — pipeline/mono/README.md. -->
+<style id="promo-kit">
+.promo-bar{background:#B3261E;color:#fff;text-align:center;font-weight:600;padding:8px 16px;font-size:16px}
+.promo-bar b,.p-timer b{font-variant-numeric:tabular-nums}
+.sale-line{display:flex;align-items:center;gap:8px;margin-top:4px}
+.was{color:var(--haze,#9a9a9a);text-decoration:line-through;font-weight:400;font-size:max(16px,.8em)}
+.save{display:inline-block;padding:2px 10px;border-radius:999px;background:#B3261E;color:#fff;font:600 16px/1.5 system-ui,sans-serif;vertical-align:middle}
+.promo-box{margin:16px 0 4px}
+.promo-after{display:grid;gap:10px;margin-top:16px}
+[data-promo][hidden]{display:none}
+.p-line{display:flex;gap:8px;align-items:center;font-weight:600}
+.p-line svg{flex:none}
+.p-stock{color:#FF8A7A}
+.p-stars{color:#FFC94D;letter-spacing:2px}
+a.p-line{min-height:44px;width:fit-content;text-decoration-color:var(--line-strong,#555);text-underline-offset:4px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border:0;margin:0;padding:0}
+.tiers legend{font-weight:600;margin-bottom:8px;padding:0}
+.tier{position:relative;display:grid;align-content:start;gap:2px;min-height:64px;padding:8px 10px;border:1px solid var(--line-strong,#6b6b80);border-radius:14px;cursor:pointer}
+.tier:has(input:checked){border-color:var(--signal,#5EE6E0);box-shadow:0 0 0 1px var(--signal,#5EE6E0)}
+.tier:has(input:focus-visible){outline:2px solid var(--fg,#fff);outline-offset:2px}
+.tier input{position:absolute;opacity:0;pointer-events:none}
+.tier .t-name{font-weight:600}
+.tier .t-off{color:var(--signal,#5EE6E0);font-weight:600}
+.p-gift{padding:12px 16px;border-radius:14px;background:var(--surface,#1b1c38)}
+.promo-hero{margin-top:8px;font-weight:600}
+.cart-up{color:var(--signal,#5EE6E0);font-weight:600}
+.welcome{max-width:min(420px,calc(100vw - 32px));padding:24px;border:1px solid var(--line,#333);border-radius:20px;background:var(--surface,#1b1c38);color:var(--fg,#fff);text-align:center}
+.welcome::backdrop{background:rgb(0 0 0/.6)}
+.welcome .wl-t{font:600 26px/1.2 var(--display,inherit);margin-bottom:8px}
+.welcome .wl-code{display:flex;gap:8px;align-items:center;justify-content:center;margin:16px 0 8px}
+.welcome .wl-code b{padding:12px 16px;border:1px dashed var(--line-strong,#777);border-radius:12px;letter-spacing:.1em}
+.welcome .btn{min-height:48px;padding:0 20px;white-space:nowrap}
+</style>
+<script id="promo-kit-js">
+window.Promo = (() => {
+  const TOOLS = ["sale", "stock", "tiers", "gift", "clearance", "sold24h", "reviews", "welcome"];
+  let F, P = {}, money = n => "$" + n.toFixed(2);
+  const live = t => !t || Date.parse(t) > Date.now();
+  const icon = d => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const I = { clock: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/>', box: '<path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/>',
+    fire: '<path d="M12 22c4 0 7-3 7-7 0-5-5-7-5-12-3 2-5 5-5 8-1-1-2-2-2-4-2 2-2 5-2 8 0 4 3 7 7 7z"/>', gift: '<rect x="3" y="8" width="18" height="4"/><path d="M12 8v13M5 12v9h14v-9M12 8C9 8 7 3 10 3s2 5 2 5 0-5 3-5 1 5-3 5"/>' };
+  // Демо-данные — только на локальном сервере (?promo=demo), чтобы показать вид; на живом сайте не включаются.
+  const DEMO = () => { const e = new Date(Date.now() + 2 * 864e5); e.setHours(23, 59, 0, 0); const ends = e.toISOString();
+    return { sale: { price: 49.95, was: 69.95, ends, src: "DEMO" }, stock: { left: 7, show_below: 10, src: "DEMO" },
+      tiers: { list: [{ q: 1, off: 0, name: "1 lamp" }, { q: 2, off: 10, name: "2 lamps" }, { q: 3, off: 15, name: "3 lamps" }], src: "DEMO" },
+      gift: { text: "Free gift: a USB wall adapter with every order", src: "DEMO" }, sold24h: { n: 23, src: "DEMO" },
+      reviews: { rating: 4.8, count: 126, src: "DEMO" }, clearance: null }; };
+  const fmtLeft = ms => { const s = Math.max(0, ms / 1000 | 0), d = s / 86400 | 0, h = (s % 86400) / 3600 | 0, m = (s % 3600) / 60 | 0, x = s % 60;
+    return (d ? d + "d " : "") + [h, m, x].map(v => String(v).padStart(2, "0")).join(":"); };
+  const timer = ends => `<b data-ends="${ends}">${fmtLeft(Date.parse(ends) - Date.now())}</b>`;
+  return {
+    init(facts, promo = {}, fmt) {
+      F = facts; if (fmt) money = fmt; P = {}; const audit = [];
+      const local = /^(127\.0\.0\.1|localhost)$/.test(location.hostname), q = new URLSearchParams(location.search);
+      if (local && q.get("promo") === "demo") promo = Object.assign({}, promo, DEMO());
+      if (local && q.get("welcome") === "demo") promo = Object.assign({}, promo, { welcome: { off: 10, code: "WELCOME10", delay: 2, src: "DEMO" } });
+      for (const k of TOOLS) { const x = promo[k]; if (!x) continue;
+        if (x.src && live(x.ends) && !(k === "sale" && !(x.was > x.price))) { P[k] = x; audit.push({ tool: k, src: x.src, ends: x.ends || null }); }
+        else console.warn("promo " + k + ": no src, expired, or old price ≤ new price; hidden"); }
+      window.PROMO_AUDIT = audit;
+    },
+    unit() { return P.sale ? P.sale.price : F.price; },
+    offFor(q) { const t = (P.tiers ? P.tiers.list : []).filter(x => q >= x.q).pop(); return t ? t.off : 0; },
+    // как в Shopify (проверено в checkout 27.10): скидка на каждую штуку, вниз до цента — 2 × $279.00 −10 % = $125.92
+    total(q) { const c = Math.round(this.unit() * 100), d = Math.floor(c * this.offFor(q) / 100); return q * (c - d) / 100; },
+    nextTier(q) { const t = (P.tiers ? P.tiers.list : []).find(x => x.q > q && x.off > this.offFor(q)); return t ? { need: t.q - q, off: t.off } : null; },
+    cartHint(q) { const el = document.querySelector(".cart-up"); if (!el) return; const t = q ? this.nextTier(q) : null;
+      el.hidden = !t; if (t) el.textContent = `Add ${t.need} more and save ${t.off}% on your order`; },
+    addQty() { const r = document.querySelector('input[name="promo-tier"]:checked'); return r ? +r.value : 1; },
+    // Скидка новому посетителю: код из Shopify (src), один раз на посетителю; через delay с (45) или когда мышь уходит к вкладкам после 30 с (канон аудита §1.5)
+    welcome(W) {
+      try { if (localStorage.getItem("welcome-seen")) return; } catch (e) {}
+      const d = document.createElement("dialog"); d.className = "welcome"; d.setAttribute("aria-labelledby", "wl-t");
+      d.innerHTML = `<p class="wl-t" id="wl-t">Get ${W.off}% off your order</p><p>For one lamp. It doesn't stack with bundle savings.</p>
+        <p class="wl-code"><b>${W.code}</b><button type="button" class="btn btn-buy wl-copy">Apply code</button></p>
+        <button type="button" class="btn btn-ghost wl-x">No thanks</button>`;
+      document.body.append(d);
+      const seen = () => { try { localStorage.setItem("welcome-seen", 1); } catch (e) {} };
+      d.querySelector(".wl-x").onclick = () => d.close();
+      d.querySelector(".wl-copy").onclick = e => { fetch("/discount/" + encodeURIComponent(W.code)).catch(() => {}); navigator.clipboard?.writeText(W.code); e.target.textContent = "Applied at checkout"; };
+      d.addEventListener("close", seen); d.addEventListener("click", e => { if (e.target === d) d.close(); });
+      let shown = false; const show = () => { if (shown || document.querySelector(".cart.open, dialog[open]")) return; shown = true; d.showModal(); };
+      setTimeout(show, (W.delay ?? 45) * 1000);
+      document.addEventListener("mouseout", e => { if (!e.relatedTarget && e.clientY <= 0 && performance.now() > 30000) show(); });
+    },
+    render() {
+      const S = P.sale, pct = S ? Math.round((1 - S.price / S.was) * 100) : 0;
+      document.querySelectorAll('[data-f="price"]').forEach(el => { el.textContent = money(this.unit()); });
+      if (S) document.querySelectorAll('.price[data-f="price"]').forEach(el => (el.closest(".info-top") || el).insertAdjacentHTML("afterend", `<p class="sale-line"><s class="was">${money(S.was)}</s><span class="save">Save ${pct}%</span></p>`));
+      const bar = document.querySelector('[data-promo="bar"]');
+      if (bar && (P.clearance || (S && S.ends))) { bar.hidden = false;
+        bar.innerHTML = P.clearance ? P.clearance.text + (P.clearance.ends ? ` · ends in ${timer(P.clearance.ends)}` : "") : `Sale: save ${pct}% · ends in ${timer(S.ends)}`; }
+      document.querySelectorAll('[data-promo="hero"]').forEach(h => { if (S) { h.hidden = false; h.innerHTML = `Now ${money(S.price)}, was <s>${money(S.was)}</s>` + (S.ends ? ` · ends in ${timer(S.ends)}` : ""); } });
+      document.querySelectorAll('[data-promo="box"]').forEach((box, bi) => { if (!P.tiers) return;
+        box.innerHTML = `<fieldset class="tiers"><legend>Buy more, save more</legend>` + P.tiers.list.map((t, i) =>
+          `<label class="tier"><input type="radio" name="promo-tier${bi ? "-" + bi : ""}" value="${t.q}"${i ? "" : " checked"}><span class="t-name">${t.name}</span><b>${money(this.total(t.q))}</b>${t.off ? `<span class="t-off">Save ${t.off}%</span>` : ""}</label>`).join("") + `</fieldset>`;
+        box.hidden = false;
+        // цена на кнопке = сумма выбранного комплекта
+        box.addEventListener("change", e => { const b = box.parentElement.querySelector('[data-add] [data-f="price"]'); if (b) b.textContent = money(this.total(+e.target.value));
+          document.querySelectorAll('.sbar [data-f="price"]').forEach(x => x.textContent = money(this.total(+e.target.value))); }); });   // липкая панель кладёт выбранный комплект — и цену показывает его
+      document.querySelectorAll('[data-promo="after"]').forEach(box => { let h = "";
+        if (S && S.ends) h += `<p class="p-line p-timer">${icon(I.clock)}Sale ends in&nbsp;${timer(S.ends)}</p>`;
+        if (P.stock && P.stock.left <= (P.stock.show_below || 10)) h += `<p class="p-line p-stock">${icon(I.box)}Only ${P.stock.left} left in stock</p>`;
+        if (P.sold24h) h += `<p class="p-line">${icon(I.fire)}${P.sold24h.n} sold in the last 24 hours</p>`;
+        // рейтинг под кнопкой — только если рядом нет рейтинга под названием (панель 27.10: дубль); звёзды — та же заливка, что в отзывах
+        if (P.reviews && !box.closest("section, .info")?.querySelector("[data-hero-rv]")) { const t = `<span class="rv-stars" style="--r:${P.reviews.rating}" aria-hidden="true"><i></i></span>${P.reviews.rating} (${P.reviews.count} reviews)`; h += document.getElementById("reviews") ? `<a class="p-line" href="#reviews">${t}</a>` : `<p class="p-line">${t}</p>`; }
+        if (P.gift) h += `<p class="p-line p-gift">${icon(I.gift)}${P.gift.text}</p>`;
+        if (h) { box.innerHTML = h; box.hidden = false; } });
+      if (P.welcome) this.welcome(P.welcome);
+      if (document.querySelector("[data-ends]")) setInterval(() => document.querySelectorAll("[data-ends]").forEach(t => {
+        const left = Date.parse(t.dataset.ends) - Date.now(); if (left <= 0) location.reload(); else t.textContent = fmtLeft(left); }), 1000);
+    }
+  };
+})();
+</script>
+<!-- Блок отзывов моно-сайта (24.10). Вставляется перед </body> вместе с <section id="reviews" data-reviews></section> на месте блока.
+     Данные — объект REVIEWS в коде страницы: { src, label, note, items: [{ name, country, date: "2024-05", stars, text, from, photo }] }.
+     Правда: только настоящие отзывы с src (приложение отзывов или поставщик с пометкой источника), все подряд, без отбора и правки слов;
+     перевод — дословный, с пометкой «Translated from …». Без src блок не показывается.
+     ?reviews=demo на 127.0.0.1/localhost — образец вида с выдуманными отзывами и пометкой DEMO; на живом сайте не включается. -->
+<style id="reviews-kit-css">
+.rv-card{margin-top:16px;padding:20px;border-radius:20px;background:var(--surface)}
+.rv-score{display:flex;align-items:center;gap:16px}
+.rv-count{margin-top:6px;color:var(--haze);font-size:15px}
+.rv-src{margin-top:12px;color:var(--haze);font-size:14px;line-height:1.5}
+.rv-dist{display:grid;gap:6px;margin-top:16px;font-size:15px;color:var(--haze)}
+.rv-dist li{display:grid;grid-template-columns:36px 1fr 24px;gap:8px;align-items:center}
+.rv-dist i{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--signal) var(--w),var(--line) var(--w))}
+.rv-ph{display:block;padding:0;border:0;background:none;cursor:zoom-in}
+.rv-lb{width:min(720px,calc(100vw - 32px));max-width:none;padding:0;border:0;border-radius:16px;background:#000}
+.rv-lb::backdrop{background:rgb(0 0 0/.8)}
+.rv-lb img{display:block;width:100%;height:auto}
+.rv-lb button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px;border:0;border-radius:22px;background:rgb(0 0 0/.6);color:#fff;font-size:20px}
+@media (min-width:900px){.rv-list > .rv:last-child:nth-child(3n+1){grid-column:2}}
+.rv-avg{font:600 48px/1 var(--display)}
+.rv-stars{position:relative;display:inline-block;color:var(--line-strong);letter-spacing:2px;font-size:20px;line-height:1}
+.rv-stars::before{content:"★★★★★"}
+.rv-stars i{position:absolute;inset:0 auto 0 0;overflow:hidden;white-space:nowrap;color:#FFC94D;width:calc(var(--r) / 5 * 100%)}
+.rv-stars i::before{content:"★★★★★"}
+.rv-note{display:flex;gap:10px;align-items:flex-start;margin-top:12px;padding:14px 16px;border-radius:16px;background:var(--surface);font-size:15px;line-height:1.45}
+.rv-note svg{flex:none;margin-top:2px;color:var(--signal)}
+.rv-photos{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-top:16px}
+.rv-photos::-webkit-scrollbar{display:none}
+.rv-photos img{flex:none;width:96px;height:96px;object-fit:cover;border-radius:12px}
+.rv-list{display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:16px}
+.rv-list::-webkit-scrollbar{display:none}
+.rv-list{align-items:start}  /* карточка без фото не тянется до высоты карточки с фото */
+@media (max-width:899px){.rv-list,.rv-photos{margin-inline:calc(-1 * var(--pad,16px));padding-inline:var(--pad,16px);scroll-padding-inline:var(--pad,16px)}}
+.rv{scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:20px;background:var(--surface)}
+.rv img{width:112px;height:112px;object-fit:cover;border-radius:12px}  /* фото покупателя квадратом: карточка с фото не выбивается из ряда (28.10) */
+.rv q{quotes:none;font-size:16px;line-height:1.5}
+.rv .rv-stars{align-self:flex-start}
+.rv .rv-from,.rv .rv-who{color:var(--haze)}
+.rv .rv-who{margin-top:auto}
+.rv-demo{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;background:#FF5FD2;color:#14152a;font-weight:600}
+@media (min-width:900px){.rv-side{display:grid;grid-template-columns:3fr 2fr;gap:16px;align-items:stretch}.rv-side>.h2,.rv-side>.rv-src,.rv-side>.rv-demo{grid-column:1/-1}.rv-card{display:flex;align-items:center;gap:40px;margin-top:8px}.rv-card .rv-dist{flex:1;margin-top:0}.rv-note{margin-top:8px;align-items:center;padding:20px 24px;font-size:16px}.rv-src{margin-top:0;max-width:none}.rv-list{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);gap:16px;overflow:visible;align-items:stretch}}  /* сетка по рядам: порядок 5★→3★ читается слева направо, карточки в ряду одной высоты (28.10; столбцы давали рваный низ) */
+</style>
+<script id="reviews-kit-js">
+window.Reviews = (() => {
+  const DEMO = { src: "DEMO", label: "Sample reviews to preview the layout", items: [
+    ["Jess M.", "US", "2026-11", 5, "Bought it for my boyfriend's gaming desk and now I want one for myself. It really floats!", "sc-woman"],
+    ["Daniel R.", "US", "2026-11", 5, "Took me three tries to get it floating, then it just stayed there. Guests always ask how it works.", "sc-friends"],
+    ["Priya K.", "US", "2026-11", 4, "Smaller than I pictured, the base is coaster size. Looks great on my shelf though.", "sc-shelf"],
+    ["Marcus T.", "US", "2026-11", 5, "The color shift is my favorite part. I keep it on violet at night.", "sc-gift"],
+    ["Hannah L.", "US", "2026-10", 5, "Perfect gift for my dad who loves anything space.", "sc-spacefan"],
+    ["Chris B.", "US", "2026-10", 5, "Tapping the UFO to spin it never gets old.", "sc-hands"],
+    ["Olivia P.", "US", "2026-10", 4, "Pretty and fun. Wish the cable were a bit longer.", "sc-bedside"],
+    ["Ethan W.", "US", "2026-10", 5, "Arrived well packed. Works exactly like the video.", "sc-gamer"],
+    ["Sofia G.", "US", "2026-10", 5, "My reading corner finally has a mood.", "sc-yourself"]
+  ].map(([name, country, date, stars, text, img]) => ({ name, country, date, stars, text, photo: `img/${img}-480.webp` })) };
+  const C = { US: "United States", UK: "United Kingdom", DE: "Germany", FR: "France", ES: "Spain", TR: "Türkiye", IL: "Israel", RE: "Réunion" };
+  const month = d => new Date(d + "-15").toLocaleDateString("en-US", { month: "long", year: "numeric" });
+  document.addEventListener("click", e => { const b = e.target.closest(".rv-ph"); if (!b) return;
+    const all = [...document.querySelectorAll(".rv-ph img")]; let i = all.indexOf(b.querySelector("img"));
+    const d = document.createElement("dialog"); d.className = "rv-lb"; d.innerHTML = '<img alt=""><button type="button" aria-label="Close">×</button>';
+    const im = d.querySelector("img"), show = () => { im.src = all[i].currentSrc || all[i].src; im.alt = all[i].alt; };
+    show(); document.body.append(d); d.addEventListener("close", () => d.remove());
+    d.addEventListener("click", ev => { if (ev.target === d || ev.target.tagName === "BUTTON") d.close(); });
+    d.addEventListener("keydown", ev => { if (all.length > 1 && /Arrow(Left|Right)/.test(ev.key)) { i = (i + (ev.key === "ArrowRight" ? 1 : all.length - 1)) % all.length; show(); } });
+    d.showModal(); });
+  const stars = r => `<span class="rv-stars" style="--r:${r}" role="img" aria-label="${r} out of 5 stars"><i></i></span>`;
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  return {
+    stats(R) { const n = R.items.length; return { n, avg: Math.round(R.items.reduce((a, x) => a + x.stars, 0) / n * 10) / 10 }; },
+    data(real) {
+      const demo = /^(127\.0\.0\.1|localhost)$/.test(location.hostname) && /(reviews|promo)=demo/.test(location.search);
+      return demo ? DEMO : real && real.src && real.items && real.items.length ? real : null;
+    },
+    render(real) {
+      const R = this.data(real), box = document.querySelector("[data-reviews]");
+      if (!box) return null;
+      if (!R) { box.hidden = true; return null; }
+      R.items = [...R.items].sort((x, y) => y.stars - x.stars);   // 5★ первыми, 4★ и 3★ в конце (Андре 28.10); все отзывы остаются
+      const { n, avg } = this.stats(R), photos = R.items.filter(x => x.photo);
+      box.hidden = false;
+      box.innerHTML = `<div class="wrap rv-wrap"><div class="rv-side"><h2 class="h2" id="reviews-title">What buyers say</h2>
+        ${R.src === "DEMO" ? '<p class="rv-demo">DEMO: sample reviews for layout only</p>' : ""}
+        <div class="rv-card"><div class="rv-score"><span class="rv-avg">${avg}</span><div>${stars(avg)}<p class="rv-count">${n} reviews</p></div></div>
+        ${n >= 5 ? `<ul class="rv-dist">${[5, 4, 3, 2, 1].map(s => { const c = R.items.filter(x => x.stars === s).length; return `<li><span>${s} ★</span><i style="--w:${Math.round(c / n * 100)}%"></i><span>${c}</span></li>`; }).join("")}</ul>` : ""}</div>
+        ${R.note ? `<p class="rv-note"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m7 13 2 2m1-5 2 2m1-5 2 2"/></svg><span>${esc(R.note)}</span></p>` : ""}
+        <p class="rv-src">Highest rated first. ${esc(R.label)}.</p></div>
+        <div class="rv-main">${photos.length > 2 ? `<div class="rv-photos">${photos.map(x => `<button type="button" class="rv-ph" aria-label="Open photo from ${esc(x.name)}"><img src="${x.photo}" width="96" height="96" loading="lazy" decoding="async" alt="Photo from ${esc(x.name)}"></button>`).join("")}</div>` : ""}
+        <ul class="rv-list">${R.items.map(x => `<li class="rv">${x.photo && photos.length <= 2 ? `<button type="button" class="rv-ph" aria-label="Open photo from ${esc(x.name)}"><img src="${x.photo}" width="480" height="360" loading="lazy" decoding="async" alt="Photo from ${esc(x.name)}"></button>` : ""}
+          ${stars(x.stars)}<q data-quote>${esc(x.text)}</q>${x.from ? `<p class="rv-from">Translated from ${esc(x.from)}</p>` : ""}
+          <p class="rv-who">${esc(x.name)} · ${C[x.country] || esc(x.country)} · ${month(x.date)}</p></li>`).join("")}</ul></div></div></div>`;
+      return { n, avg, src: R.src };
+    }
+  };
+})();
+</script>
+
+
+<script>
+const FACTS = {
+  brand: "Yurix", product: "Levitating UFO Lamp", price: 279, currency: "USD",
+  shipping: "Free US shipping on every order", tracking: "Tracked on every order",
+  returnsDays: 30, cancelHours: 24, email: "info@yurix.info",
+  hours: "Mon–Fri 9:00 AM–6:00 PM ET", reply: "We reply within 24 hours on business days"
+};
+// Приёмы продаж: включать только с настоящими данными (src, ends). Описание полей — pipeline/mono/README.md
+const PROMO = {
+  // Андре 26.10: комплекты и скидка новому. Те же скидки должны быть в Shopify: автоматическая скидка за количество (2 шт. −10 %, 3 шт. −15 %) и код WELCOME10 (−10 %)
+  tiers: { list: [{ q: 1, off: 0, name: "1 lamp" }, { q: 2, off: 10, name: "2 lamps" }, { q: 3, off: 15, name: "3 lamps" }], src: "Andre 26.10: Shopify automatic discount 2 = -10%, 3 = -15%" },
+  welcome: { off: 10, code: "WELCOME10", src: "Andre 26.10: Shopify discount code WELCOME10" }
+};
+const REVIEWS = {"src": "CJ Dropshipping product reviews, pid 1796428953477976064 (cj/reviews.json, 24.10)", "label": "These are reviews from buyers of this same lamp from our supplier, CJ Dropshipping. We display nine of the ten reviews; one is about delivery to Colombia, which is outside of our US market. Reviews in other languages have been translated into English", "note": "3 of 9 buyers found it smaller than they expected. The base is 4.25 in (10.8 cm) wide, about the size of a coaster.", "items": [{"name": "V***o", "country": "IL", "date": "2024-05", "stars": 3, "text": "The size is very small.", "from": "Arabic"}, {"name": "J***f", "country": "RE", "date": "2024-05", "stars": 5, "text": "Such a beautiful product, gorgeous 😍😍", "from": "French"}, {"name": "F***w", "country": "RE", "date": "2024-05", "stars": 5, "text": "Really great, excellent product 😃😃", "from": "French", "photo": "img/rv-cj-1.webp"}, {"name": "K***b", "country": "UK", "date": "2024-04", "stars": 5, "text": "it is beautiful."}, {"name": "U***o", "country": "UK", "date": "2024-02", "stars": 5, "text": "Lamp looks very beautiful,  there are three dimming modes and a switch on the USB cable, seller packaged very epwell and arrivedvin perfect condition, order dispatched and received quickly, well packaged, seller recommended, thank you"}, {"name": "D***r", "country": "TR", "date": "2024-02", "stars": 4, "text": "Great, just a little smaller than I expected.", "from": "Turkish"}, {"name": "X***l", "country": "DE", "date": "2024-02", "stars": 4, "text": "Unfortunately it doesn't look like the one shown here! The pattern is hardly visible."}, {"name": "E***w", "country": "FR", "date": "2024-01", "stars": 5, "text": "There are 3 brightness levels! And the lamp is gorgeous!", "from": "French"}, {"name": "Z***u", "country": "ES", "date": "2024-01", "stars": 4, "text": "Very small.", "from": "Spanish"}]};
+(() => {
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const money = n => "$" + n.toFixed(2);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // facts
+  $$("[data-f]").forEach(el => { const k = el.dataset.f; el.textContent = k === "price" ? money(FACTS.price) : FACTS[k]; });
+  { const rv = Reviews.render(REVIEWS); if (rv) { PROMO.reviews = { rating: rv.avg, count: rv.n, src: rv.src };
+    $$("[data-hero-rv]").forEach(a => { a.hidden = false; a.innerHTML = `<span class="rv-stars" style="--r:${rv.avg}" aria-hidden="true"><i></i></span>${rv.avg} · ${rv.n} buyer reviews`; }); } else $$("[data-hero-rv]").forEach(a => a.remove()); }
+  Promo.init(FACTS, PROMO, money); Promo.render();
+  // липкая панель на телефоне: видна, когда ни первый экран, ни блок покупки не на экране
+  { const sbar = $(".sbar"), vis = new Map();
+    if (sbar && "IntersectionObserver" in window) { const io = new IntersectionObserver(es => { es.forEach(e => vis.set(e.target, e.isIntersecting));
+        const on = ![...vis.values()].some(Boolean); sbar.classList.toggle("on", on); sbar.toggleAttribute("inert", !on); sbar.setAttribute("aria-hidden", String(!on)); document.body.classList.toggle("sbar-on", on); });
+      [".hero", "#buy", ".closing"].forEach(s => { const el = $(s); if (el) io.observe(el); }); } }
+  $$("[data-mail]").forEach(a => a.href = "mailto:" + FACTS.email);
+
+  // announcement
+  const ann = $(".ann");
+  if (ann) {
+    const items = $$("span", ann).filter(s => s.parentNode === ann); let i = 0, paused = false;
+    ann.addEventListener("mouseenter", () => paused = true);
+    ann.addEventListener("mouseleave", () => paused = false);
+    setInterval(() => { if (paused) return; items[i].classList.remove("on"); i = (i + 1) % items.length; items[i].classList.add("on"); }, 4000);
+  }
+
+  // mobile menu
+  const burger = $(".burger"), menu = $("#menu");
+  const setMenu = open => { burger.setAttribute("aria-expanded", open); menu.hidden = !open; };
+  burger.addEventListener("click", () => setMenu(menu.hidden));
+  menu.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("click", e => { if (!menu.hidden && !e.target.closest(".hdr")) setMenu(false); });
+  addEventListener("scroll", () => { if (!menu.hidden) setMenu(false); }, { passive: true });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !menu.hidden) { setMenu(false); burger.focus(); } });
+
+  // gallery
+  $$("[data-gallery]").forEach(g => {
+    const track = $(".g-track", g), slides = $$("li", track), dots = $$(".g-dot", g), prev = $(".g-prev", g), next = $(".g-next", g);
+    const step = () => slides[1].offsetLeft - slides[0].offsetLeft;
+    const max = () => track.scrollWidth - track.clientWidth;
+    const idx = () => track.scrollLeft >= max() - 2 ? slides.length - 1 : Math.round(track.scrollLeft / step());
+    const go = i => track.scrollTo({ left: Math.min(Math.max(i, 0) * step(), max()), behavior: reduce ? "auto" : "smooth" });
+    const paint = (e, k = idx()) => {
+      dots.forEach((d, j) => j === k ? d.setAttribute("aria-current", "true") : d.removeAttribute("aria-current"));
+      slides.forEach((s, j) => s.toggleAttribute("data-on", j === k)); const c = $(".g-count span", g); if (c) c.textContent = k + 1;
+      prev.disabled = k === 0; next.disabled = k === slides.length - 1;
+    };
+    dots.forEach((d, j) => d.addEventListener("click", () => go(j)));
+    prev.addEventListener("click", () => go(idx() - 1));
+    next.addEventListener("click", () => go(idx() + 1));
+    track.addEventListener("scroll", paint, { passive: true });
+    addEventListener("resize", paint);
+    paint(null, 0); // first slide on load: no layout read before first paint
+  });
+
+  // colors
+  const cg = $("[data-colors]");
+  if (cg) {
+    const ims = $$("[data-cstack] img"), rs = $$("[role=radio]", cg);
+    const pick = (r, focus) => {
+      rs.forEach((x, j) => { const on = x === r; x.setAttribute("aria-checked", on); x.tabIndex = on ? 0 : -1;
+        ims[j].classList.toggle("on", on); ims[j].toggleAttribute("aria-hidden", !on); });
+      if (focus) r.focus();
+    };
+    rs.forEach((r, i) => {
+      r.addEventListener("click", () => pick(r));
+      r.addEventListener("keydown", e => {
+        const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+        if (d) { e.preventDefault(); pick(rs[(i + d + rs.length) % rs.length], true); }
+      });
+    });
+  }
+
+  // footer: collapsible on mobile, open on desktop
+  const mq = matchMedia("(min-width: 900px)"), fd = $$(".ft details");
+  const syncFt = () => fd.forEach(d => { d.open = mq.matches; $("summary", d).tabIndex = mq.matches ? -1 : 0; });
+  mq.addEventListener("change", syncFt); syncFt();
+
+  // cart
+  const KEY = "hl-cart-qty", MAX = 10, drawer = $("#cart"), scrim = $(".scrim"), lines = $(".cart-lines", drawer), live = $("#cart-live");
+  let qty = 0, opener = null;
+  try { qty = Math.min(MAX, Math.max(0, parseInt(localStorage.getItem(KEY), 10) || 0)); } catch (e) {}
+  const show = (sel, on) => { $(sel, drawer).hidden = !on; };
+  const fail = () => { show(".cart-err", true); if (!drawer.classList.contains("open")) openCart(); };
+  const safe = fn => (...a) => { try { show(".cart-err", false); fn(...a); } catch (e) { fail(); } };
+
+  function totals() {
+    $$(".cart-count").forEach(c => { c.textContent = qty; c.hidden = !qty; });
+    $$(".cart-btn").forEach(b => b.setAttribute("aria-label", "Cart, " + qty + (qty === 1 ? " item" : " items")));
+    $$(".cart-total, .line-price", drawer).forEach(e => e.textContent = money(Promo.total(qty)));
+    Promo.cartHint(qty);
+    const minus = $(".qty-minus", drawer); if (minus) minus.disabled = qty <= 1;
+    try { localStorage.setItem(KEY, qty); } catch (e) {}
+    if (window.cartSync) window.cartSync(qty);   // в теме Shopify — настоящая корзина (/cart/add.js, /cart/update.js)
+  }
+  function render() {
+    drawer.classList.toggle("is-empty", !qty);
+    lines.innerHTML = qty ? `<li class="line">
+      <img src="img/hero-purple-480.webp" width="72" height="72" alt="">
+      <div>
+        <div class="line-top"><span>${FACTS.product}</span><span class="line-price"></span></div>
+        <p class="line-sub">Galaxy base · US plug</p>
+        <div class="line-ctl">
+          <div class="qty"><button type="button" class="qty-minus" aria-label="Decrease quantity">&minus;</button><input type="number" inputmode="numeric" min="1" max="${MAX}" value="${qty}" aria-label="Quantity"><button type="button" class="qty-plus" aria-label="Increase quantity">+</button></div>
+          <button type="button" class="line-remove">Remove</button>
+        </div>
+      </div></li>` : "";
+    totals();
+  }
+  function setQty(v) {
+    show(".cart-cap", v > MAX);
+    qty = Math.max(1, Math.min(MAX, v || 1));
+    const inp = $(".qty input", drawer); if (inp) inp.value = qty;
+    totals();
+  }
+  const inputQty = () => parseInt($(".qty input", drawer).value, 10) || qty;
+  lines.addEventListener("change", safe(e => { if (e.target.matches("input")) setQty(parseInt(e.target.value, 10)); }));
+  lines.addEventListener("click", safe(e => {
+    if (e.target.closest(".qty-plus")) setQty(inputQty() + 1);
+    else if (e.target.closest(".qty-minus")) setQty(inputQty() - 1);
+    else if (e.target.closest(".line-remove")) { qty = 0; show(".cart-cap", false); render(); $(".cart-empty .btn", drawer).focus(); }
+  }));
+
+  function openCart() {
+    drawer.classList.add("open"); scrim.classList.add("open"); document.documentElement.classList.add("lock");
+    $(".cart-x", drawer).focus();
+  }
+  function closeCart() {
+    drawer.classList.remove("open"); scrim.classList.remove("open"); document.documentElement.classList.remove("lock");
+    if (opener) opener.focus();
+  }
+  $$("[data-add]").forEach(b => b.addEventListener("click", safe(() => {
+    opener = b;
+    if (qty >= MAX) { render(); openCart(); show(".cart-cap", true); return; }
+    const n = Promo.addQty(); qty = Math.min(MAX, n > 1 ? Math.max(qty, n) : qty + 1); show(".cart-cap", false); render(); openCart();
+    live.textContent = ""; setTimeout(() => live.textContent = "Added to cart", 60);
+  })));
+  $$(".cart-btn").forEach(b => b.addEventListener("click", safe(() => { opener = b; openCart(); })));
+  $$("[data-cart-close]").forEach(b => b.addEventListener("click", closeCart));
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && drawer.classList.contains("open")) closeCart(); });
+  drawer.addEventListener("keydown", e => {
+    if (e.key !== "Tab") return;
+    const f = $$("a[href], button:not([disabled]), input", drawer).filter(x => x.offsetParent !== null);
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+  render();
+  window.cartSet = v => { qty = Math.max(0, Math.min(MAX, v | 0)); render(); };   // тема Shopify: количество из /cart.js при загрузке
+})();
+// Видео-петли (пилот F17): после загрузки страницы, только в зоне видимости, без звука; не грузим при «меньше движения» и экономии трафика
+(() => {
+  const vids = document.querySelectorAll("video[data-src]");
+  if (!vids.length || matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData)) return;
+  const start = () => {
+    const io = new IntersectionObserver(es => es.forEach(e => { const v = e.target;
+      if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); }), { rootMargin: "200px" });
+    vids.forEach(v => { v.addEventListener("playing", () => v.classList.add("on"), { once: true }); io.observe(v); });
+  };
+  if (document.readyState === "complete") start(); else addEventListener("load", start);
+})();
+// миниатюры для точек галереи (видны только на компьютере): маленький вариант фото из srcset
+document.querySelectorAll("[data-gallery]").forEach(g => { const dots = g.querySelectorAll(".g-dot"), imgs = g.querySelectorAll(".g-track li img");
+  dots.forEach((d, i) => { const im = imgs[i]; if (!im) return; const src = (im.getAttribute("srcset") || "").split(",")[0].trim().split(" ")[0] || im.getAttribute("src");
+    d.style.setProperty("--thumb", `url("${src}")`); }); });
+</script>
 </body>
 </html>
