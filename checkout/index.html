@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0c0c1a">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<title>Checkout | Yurix</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="pricing.js"></script>
+<script defer src="checkout.js"></script>
+</head>
+<body>
+<header><a class="brand" href="/">YURIX</a><a href="/product.html#buy">← Back to lamp</a></header>
+<main>
+<h1>Checkout</h1>
+<p id="loading">Checkout needs JavaScript. You can also contact <a href="mailto:info@yurix.info">info@yurix.info</a>.</p>
+<div id="layout" hidden>
+<aside aria-labelledby="summary">
+  <h2 id="summary">Order summary</h2>
+  <div class="item">
+    <img src="/img/hero-purple-480.webp" width="100" height="84" alt="Purple UFO lamp hovering above its galaxy base">
+    <div><strong>Levitating UFO Lamp</strong><p>Galaxy base · US plug</p>
+      <label class="quantity">Qty <select id="quantity" aria-label="Quantity"></select></label>
+    </div>
+  </div>
+  <div id="amounts" aria-live="polite">
+    <div>Subtotal <span id="subtotal"></span></div>
+    <div id="discount" hidden><span id="offer"></span><span id="savings"></span></div>
+    <div>Shipping <span id="shipping"></span></div>
+    <div class="total"><strong id="total-label">Total</strong><strong><small>USD</small> <span id="total"></span></strong></div>
+  </div>
+  <details id="coupon">
+    <summary>Discount code</summary>
+    <div class="row"><input id="code" type="text" maxlength="24" autocomplete="off" aria-label="Discount code" placeholder="Enter code"><button type="button" id="apply">Apply</button></div>
+    <p id="feedback" role="status"></p>
+  </details>
+</aside>
+<section>
+  <form id="details" method="post" hidden>
+    <h2>Delivery</h2>
+    <label>Country / Region
+      <select id="country" autocomplete="shipping country" required>
+        <option value="US">United States</option>
+        <option value="HK">Hong Kong</option>
+      </select>
+    </label>
+    <p class="notice" id="delivery" aria-live="polite"></p>
+    <div class="pair">
+      <label>Full name<input id="full" autocomplete="shipping name" required maxlength="70" pattern=".*\S.*"></label>
+      <label>Email<input id="email" type="email" autocomplete="email" required maxlength="100" pattern=".+@.+\..+"></label>
+    </div>
+    <label>Street address<input id="street" autocomplete="shipping address-line1" required maxlength="100" pattern=".*\S.*"></label>
+    <label>Apartment, suite or floor <small>(optional)</small><input id="unit" autocomplete="shipping address-line2" maxlength="65"></label>
+    <div class="address">
+      <label><span id="city-label">City</span><input id="city" autocomplete="shipping address-level2" required maxlength="55" pattern=".*\S.*"></label>
+      <label id="state-block">State<select id="state" autocomplete="shipping address-level1" required><option value="">Select</option></select></label>
+      <label id="zip-block">ZIP code<input id="zip" autocomplete="shipping postal-code" inputmode="numeric" pattern="[0-9]{5}(-[0-9]{4})?" maxlength="10" title="Enter a 5-digit ZIP or ZIP+4, e.g. 10001 or 10001-1234." required></label>
+    </div>
+    <label>Phone <small>(optional)</small><input id="phone" type="tel" autocomplete="shipping tel" maxlength="28"></label>
+    <h2>Payment</h2>
+    <p>Nothing is charged here. Send your request by email after review. Yurix will confirm availability, the final total and payment instructions by email.</p>
+    <button class="primary" id="review-button" type="submit">Review order →</button>
+  </form>
+  <div id="review" hidden>
+    <h2 tabindex="-1" id="review-title">Review your order</h2>
+    <p id="recipient"></p>
+    <button type="button" id="edit">Edit details</button>
+    <h2>Send your request</h2>
+    <p>Open the draft and press <strong>Send</strong> in your email app. Your order is confirmed only when Yurix replies. Please leave out all card details.</p>
+    <a class="primary" id="compose">Open email draft →</a>
+    <p id="status" role="status"></p>
+    <p>No email app? Copy the request below and send it to <strong>info@yurix.info</strong>.</p>
+    <textarea id="draft" aria-label="Order request" rows="8" readonly></textarea>
+    <button type="button" id="copy">Copy request</button>
+    <span id="copied" role="status"></span>
+  </div>
+</section>
+</div>
+</main>
+<footer>
+  <a href="/policies/shipping-policy.html">Shipping</a><a href="/policies/refund-policy.html">Returns</a>
+  <a href="/policies/terms-of-service.html">Terms</a><a href="/policies/privacy-policy.html">Privacy</a>
+  <a href="mailto:info@yurix.info">info@yurix.info</a>
+</footer>
+</body>
+</html>
